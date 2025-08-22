@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Auto Slideshow</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @keyframes slide {
+            0% {
+                transform: translateX(0);
+            }
+
+            25% {
+                transform: translateX(0);
+            }
+
+            30% {
+                transform: translateX(-100%);
+            }
+
+            50% {
+                transform: translateX(-100%);
+            }
+
+            55% {
+                transform: translateX(-200%);
+            }
+
+            75% {
+                transform: translateX(-200%);
+            }
+
+            80% {
+                transform: translateX(-300%);
+            }
+
+            100% {
+                transform: translateX(-300%);
+            }
+        }
+
+        .wrapper {
+            animation: slide 16s infinite;
+        }
+    </style>
+</head>
+
+<body class="bg-blue-300 font-sans">
+    <div class="w-[85vmin] h-[15vmin] mx-auto my-0 overflow-hidden border-[20px] border-white rounded-lg shadow-[10px_25px_30px_rgba(30,30,200,0.3)] flex items-center justify-center absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2">
+        <div class="relative  wrapper flex w-[400%]">
+            <div class="slide w-full flex items-center justify-center flex-shrink-0">
+                <p class="text-2xl text-center bg-white p-5 text-gray-800 shadow-lg">FoSTaC - ( Advanced manufacturing Level 2 )</p>
+            </div>
+            <div class="slide w-full flex items-center justify-center flex-shrink-0">
+                <p class="text-2xl text-center bg-white p-5 text-gray-800 shadow-lg">NSDC - Food regulatory affairs manager</p>
+            </div>
+            <div class="slide w-full flex items-center justify-center flex-shrink-0">
+                <p class="text-2xl text-center bg-white p-5 text-gray-800 shadow-lg">Food and Nutrition – Swayam</p>
+            </div>
+            <div class="slide w-full flex items-center justify-center flex-shrink-0">
+                <p class="text-2xl text-center bg-white p-5 text-gray-800 shadow-lg">AutoCAD</p>
+            </div>
+            <div class="slide w-full flex items-center justify-center flex-shrink-0">
+                <p class="text-2xl text-center bg-white p-5 text-gray-800 shadow-lg"> CorelDRAW</p>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

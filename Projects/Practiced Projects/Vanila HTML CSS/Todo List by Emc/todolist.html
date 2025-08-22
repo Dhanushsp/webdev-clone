@@ -1,0 +1,21 @@
+<input id="input">
+<button onclick="update()">Add</button>
+
+<ul id="ul">
+    
+</ul>
+
+<script>
+    var input=document.getElementById("input")
+    var ul= document.getElementById("ul")
+
+    function update(){
+        var newlist=document.createElement("li")
+        newlist.innerHTML=input.value+"<button onclick='del(event)'>Delete</button>"
+        ul.append(newlist)
+    }
+
+    function del(event){
+        event.target.parentElement.remove()
+    }
+</script>

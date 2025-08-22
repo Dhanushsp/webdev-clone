@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carousel with Tailwind</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+
+        @keyframes showContent {
+            to {
+                transform: translateY(0px);
+                filter: blur(0px);
+                opacity: 1;
+            }
+        }
+
+        .animate-text {
+            animation: showContent 0.5s ease-out forwards;
+        }
+    </style>
+</head>
+
+<body class="bg-black text-gray-200">
+
+    <!-- Header -->
+    <header class="max-w-5xl mx-auto h-12 flex items-center px-4 z-50">
+        <nav class="flex space-x-10">
+            <a href="#" class="text-gray-200 hover:text-gray-400">Home</a>
+            <a href="#" class="text-gray-200 hover:text-gray-400">Contacts</a>
+            <a href="#" class="text-gray-200 hover:text-gray-400">Info</a>
+        </nav>
+    </header>
+
+    <!-- Carousel -->
+    <div class="relative w-screen h-screen mt-[-50px] overflow-hidden" id="carousel-container">
+        <!-- Carousel image -->
+        <div class="absolute inset-0">
+            <div class="absolute inset-0 z-10">
+                <img src="image/img1.jpg" class="w-full h-full object-cover" id="carousel-image">
+                <div
+                    class="absolute top-1/4 left-1/3 transform -translate-x-1/2 max-w-5xl px-4 text-white text-shadow-lg">
+                    <div
+                        class="font-bold tracking-[0.5em] opacity-0 translate-y-12 blur-lg" id="carousel-text1">LUNDEV</div>
+                    <div
+                        class="text-5xl font-bold leading-tight opacity-0 translate-y-12 blur-lg" id="carousel-text2">DESIGN SLIDER</div>
+                    <div
+                        class="text-5xl font-bold text-orange-500 opacity-0 translate-y-12 blur-lg" id="carousel-text3">ANIMAL</div>
+                    <div class="mt-4 text-sm opacity-0 translate-y-12 blur-lg" id="carousel-text4">
+                        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ut sequi, rem magnam nesciunt minima
+                        placeat, itaque eum neque officiis unde, eaque optio ratione aliquid assumenda facere ab et
+                        quasi ducimus aut doloribus non numquam. Explicabo, laboriosam nisi reprehenderit tempora at
+                        laborum natus unde. Ut, exercitationem eum aperiam illo illum laudantium?
+                    </div>
+                    <div
+                        class="mt-5 grid grid-cols-2 gap-3 opacity-0 translate-y-12 blur-lg" id="carousel-text5">
+                        <button class="bg-gray-200 text-black font-medium py-2 px-4 uppercase tracking-wider">See
+                            More</button>
+                        <button
+                            class="bg-transparent border border-white text-gray-200 font-medium py-2 px-4 uppercase tracking-wider">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Thumbnails for navigation -->
+        <div class="absolute bottom-12 left-3/4 transform -translate-x-1/2 flex space-x-5 z-50">
+            <div class="relative w-36 h-56">
+                <img src="image/img1.jpg" class="w-full h-full object-cover rounded-lg thumbnail" data-background="image/img1.jpg" data-text="LUNDEV, DESIGN SLIDER, ANIMAL, Unique description for first image, Custom action buttons for first image">
+                <div class="absolute bottom-2 left-2 text-white">
+                    <div class="font-medium">Image 1 Title</div>
+                    <div class="text-sm font-light">Image 1 Description</div>
+                </div>
+            </div>
+            <div class="relative w-36 h-56">
+                <img src="image/img2.jpg" class="w-full h-full object-cover rounded-lg thumbnail" data-background="image/img2.jpg" data-text="Text for second image, Unique content for image 2, Another heading, Second image content description, Action for second image">
+                <div class="absolute bottom-2 left-2 text-white">
+                    <div class="font-medium">Image 2 Title</div>
+                    <div class="text-sm font-light">Image 2 Description</div>
+                </div>
+            </div>
+            <div class="relative w-36 h-56">
+                <img src="image/img3.jpg" class="w-full h-full object-cover rounded-lg thumbnail" data-background="image/img3.jpg" data-text="Heading for third image, Design ideas for third, Unique description for third image, Customize with third content, Third image call to action">
+                <div class="absolute bottom-2 left-2 text-white">
+                    <div class="font-medium">Image 3 Title</div>
+                    <div class="text-sm font-light">Image 3 Description</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Navigation arrows -->
+        <div class="absolute top-[80%] right-[52%] flex space-x-3 z-50">
+            <button
+                class="w-10 h-10 bg-gray-200/30 rounded-full text-white flex items-center justify-center hover:bg-white hover:text-black transition duration-500" id="prev">&lt;</button>
+            <button
+                class="w-10 h-10 bg-gray-200/30 rounded-full text-white flex items-center justify-center hover:bg-white hover:text-black transition duration-500" id="next">&gt;</button>
+        </div>
+    </div>
+
+    <script>
+        // Get DOM elements
+        const nextDom = document.getElementById('next');
+        const prevDom = document.getElementById('prev');
+        const carouselImage = document.getElementById('carousel-image');
+        const carouselText1 = document.getElementById('carousel-text1');
+        const carouselText2 = document.getElementById('carousel-text2');
+        const carouselText3 = document.getElementById('carousel-text3');
+        const carouselText4 = document.getElementById('carousel-text4');
+        const carouselText5 = document.getElementById('carousel-text5');
+        const thumbnailItems = document.querySelectorAll('.thumbnail');
+        const timeAutoNext = 7000;
+    
+        let currentIndex = 0;
+    
+        // Function to change both carousel image and unique text content
+        function changeBackgroundImage(index) {
+            const newImageSrc = thumbnailItems[index].getAttribute('data-background');
+            const textContent = thumbnailItems[index].getAttribute('data-text').split(',');
+    
+            carouselImage.src = newImageSrc;  // Change carousel image source
+    
+            // Change the unique text content for each image
+            const textElements = [carouselText1, carouselText2, carouselText3, carouselText4, carouselText5];
+            textContent.forEach((text, i) => {
+                textElements[i].textContent = text;
+                textElements[i].classList.remove('animate-text');
+                void textElements[i].offsetWidth;  // Force reflow to restart animation
+                textElements[i].classList.add('animate-text');
+            });
+        }
+    
+        // Handle next and prev button clicks
+        nextDom.onclick = function () {
+            currentIndex = (currentIndex + 1) % thumbnailItems.length;
+            changeBackgroundImage(currentIndex);
+        }
+    
+        prevDom.onclick = function () {
+            currentIndex = (currentIndex - 1 + thumbnailItems.length) % thumbnailItems.length;
+            changeBackgroundImage(currentIndex);
+        }
+    
+        // Auto change every timeAutoNext seconds
+        let runNextAuto = setInterval(() => {
+            nextDom.click();
+        }, timeAutoNext);
+    
+        // Change background when clicking on thumbnails
+        thumbnailItems.forEach((thumbnail, index) => {
+            thumbnail.onclick = function () {
+                changeBackgroundImage(index);
+            };
+        });
+    
+        // Initialize the first image and text content on page load
+        window.onload = () => {
+            changeBackgroundImage(currentIndex);
+        };
+    </script>
+    
+
+</body>
+
+</html>

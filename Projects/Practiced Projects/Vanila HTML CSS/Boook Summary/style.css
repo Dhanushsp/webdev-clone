@@ -1,0 +1,149 @@
+
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+}
+
+.navbar{
+    background-color: blue;
+    padding: 5px;
+}
+
+.container{
+    padding: 15px;
+    
+}
+
+.bookcontainer{
+    width:25%;
+    background-color: black;
+    color:white;
+    padding: 15px;
+    border-radius: 10px;
+    margin:15px;
+    display: inline-block;
+}
+
+.bookcontainer h1{
+    color:blue;
+    
+}
+
+.bookcontainer button{
+    background-color: blue;
+    color: black;
+    padding: 5px;
+    border-radius: 5px;
+    padding-left: 10px;
+    padding-right: 10px;
+    border:none;
+    margin-top: 10px;
+    margin-left: 40%;
+}
+
+.button{
+    background-color: blue;
+    color:black ;
+    border-radius: 100%;
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    padding:30px;
+    padding-left: 45px;
+    padding-right:45px ;
+    border: none;
+    font-size: 40px;
+    z-index: 1;
+}
+.overlay{
+    background-color: black;
+    position: absolute;
+    opacity: 0.8;
+    top:0;
+    height: 100%;
+    width: 100%;
+    z-index: 2;
+    display: none;
+    
+}
+
+.popup-box{
+    position: absolute;
+    top: 20%;
+    left: 30%;
+    background-color: black;
+    color: white;
+    height: 40%;
+    width: 40%;
+    border-radius: 10px;
+    padding-left: 15px;
+    padding: 15px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    z-index: 3;
+    display: none;
+}
+
+#input-title{
+    background-color: transparent;
+    width: 90%;
+    border: none;
+    border-bottom: 1px solid black;
+    margin:5px;
+    padding:5px;
+    font-size: 20px;
+    color: white;
+}
+
+#input-author{
+    background-color: transparent;
+    width: 90%;
+    border: none;
+    border-bottom: 1px solid black;
+    margin:5px;
+    padding:5px;
+    font-size: 20px;
+    color: white;
+}
+
+#input-description{
+    background-color: transparent;
+    width: 100%;
+    border: none;
+    border-bottom: 1px solid black;
+    margin:5px;
+    padding:5px;
+    font-size: 20px;
+    color: white;
+}
+
+#add-book{
+    background-color: blue;
+    padding: 10px;
+    width: 100px;
+    border:none;
+    border-radius: 10px;
+
+}
+
+#cancel-popup{
+    background-color: blue;
+    padding: 10px;
+    width: 100px;
+    border:none;
+    border-radius: 10px;
+
+}
+
+.popup-box input::placeholder{
+    color: white;
+}
+
+.popup-box textarea::placeholder{
+    color: white;
+}
+

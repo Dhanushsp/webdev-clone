@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-cast-api-enabled="true">
+
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <script nonce="m9I9AzTucf3AgIFnhDP8yQ">
+        if ('undefined' == typeof Symbol || 'undefined' == typeof Symbol.iterator) {
+            delete Array.prototype.entries;
+        }
+    </script>
+    <style name="www-roboto" nonce="FdOApr3VZjgYoXu1Nh6M8w">
+        @font-face {
+            font-family: 'Roboto';
+            font-style: normal;
+            font-weight: 400;
+            src: url(//fonts.gstatic.com/s/roboto/v18/KFOmCnqEu92Fr1Mu72xKOzY.woff2)format('woff2');
+            unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+        }
+
+        @font-face {
+            font-family: 'Roboto';
+            font-style: normal;
+            font-weight: 400;
+            src: url(//fonts.gstatic.com/s/roboto/v18/KFOmCnqEu92Fr1Mu5mxKOzY.woff2)format('woff2');
+            unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+        }
+
+        @font-face {
+            font-family: 'Roboto';
+            font-style: normal;
+            font-weight: 400;
+            src: url(//fonts.gstatic.com/s/roboto/v18/KFOmCnqEu92Fr1Mu7mxKOzY.woff2)format('woff2');
+            unicode-range: U+1F00-1FFF;
+        }
+
+        @font-face {
+            font-family: 'Roboto';
+            font-style: normal;
+            font-weight: 400;
+            src: url(//fonts.gstatic.com/s/roboto/v18/KFOmCnqEu92Fr1Mu4WxKOzY.woff2)format('woff2');
+            unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+        }
+
+        @font-face {
+            font-family: 'Roboto';
+            font-style: normal;
+            font-weight: 400;
+            src: url(//fonts.gstatic.com/s/roboto/v18/KFOmCnqEu92Fr1Mu7WxKOzY.woff2)format('woff2');
+            unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+        }
+
+        @font-face {
+            font-family: 'Roboto';
+            font-style: normal;
+            font-weight: 400;
+            src: url(//fonts.gstatic.com/s/roboto/v18/KFOmCnqEu92Fr1Mu7GxKOzY.woff2)format('woff2');
+            unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+        }
+
+        @font-face {
+            font-family: 'Roboto';
+            font-style: normal;
+            font-weight: 400;
+            src: url(//fonts.gstatic.com/s/roboto/v18/KFOmCnqEu92Fr1Mu4mxK.woff2)format('woff2');
+            unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+        }
+
+        @font-face {
+            font-family: 'Roboto';
+            font-style: normal;
+            font-weight: 500;
+            src: url(//fonts.gstatic.com/s/roboto/v18/KFOlCnqEu92Fr1MmEU9fCRc4EsA.woff2)format('woff2');
+            unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+        }
+
+        @font-face {
+            font-family: 'Roboto';
+            font-style: normal;
+            font-weight: 500;
+            src: url(//fonts.gstatic.com/s/roboto/v18/KFOlCnqEu92Fr1MmEU9fABc4EsA.woff2)format('woff2');
+            unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+        }
+
+        @font-face {
+            font-family: 'Roboto';
+            font-style: normal;
+            font-weight: 500;
+            src: url(//fonts.gstatic.com/s/roboto/v18/KFOlCnqEu92Fr1MmEU9fCBc4EsA.woff2)format('woff2');
+            unicode-range: U+1F00-1FFF;
+        }
+
+        @font-face {
+            font-family: 'Roboto';
+            font-style: normal;
+            font-weight: 500;
+            src: url(//fonts.gstatic.com/s/roboto/v18/KFOlCnqEu92Fr1MmEU9fBxc4EsA.woff2)format('woff2');
+            unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+        }
+
+        @font-face {
+            font-family: 'Roboto';
+            font-style: normal;
+            font-weight: 500;
+            src: url(//fonts.gstatic.com/s/roboto/v18/KFOlCnqEu92Fr1MmEU9fCxc4EsA.woff2)format('woff2');
+            unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+        }
+
+        @font-face {
+            font-family: 'Roboto';
+            font-style: normal;
+            font-weight: 500;
+            src: url(//fonts.gstatic.com/s/roboto/v18/KFOlCnqEu92Fr1MmEU9fChc4EsA.woff2)format('woff2');
+            unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+        }
+
+        @font-face {
+            font-family: 'Roboto';
+            font-style: normal;
+            font-weight: 500;
+            src: url(//fonts.gstatic.com/s/roboto/v18/KFOlCnqEu92Fr1MmEU9fBBc4.woff2)format('woff2');
+            unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+        }
+    </style>
+    <script name="www-roboto" nonce="m9I9AzTucf3AgIFnhDP8yQ">
+        if (document.fonts && document.fonts.load) {
+            document.fonts.load("400 10pt Roboto", "E");
+            document.fonts.load("500 10pt Roboto", "E");
+        }
+    </script>
+    <link rel="stylesheet" href="/s/player/3ede36f2/www-player.css" name="www-player" nonce="FdOApr3VZjgYoXu1Nh6M8w">
+    <style nonce="FdOApr3VZjgYoXu1Nh6M8w">
+        html {
+            overflow: hidden;
+        }
+
+        body {
+            font: 12px Roboto, Arial, sans-serif;
+            background-color: #000;
+            color: #fff;
+            height: 100%;
+            width: 100%;
+            overflow: hidden;
+            position: absolute;
+            margin: 0;
+            padding: 0;
+        }
+
+        #player {
+            width: 100%;
+            height: 100%;
+        }
+
+        h1 {
+            text-align: center;
+            color: #fff;
+        }
+
+        h3 {
+            margin-top: 6px;
+            margin-bottom: 3px;
+        }
+
+        .player-unavailable {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            padding: 25px;
+            font-size: 13px;
+            background: url(/img/meh7.png) 50% 65% no-repeat;
+        }
+
+        .player-unavailable .message {
+            text-align: left;
+            margin: 0 -5px 15px;
+            padding: 0 5px 14px;
+            border-bottom: 1px solid #888;
+            font-size: 19px;
+            font-weight: normal;
+        }
+
+        .player-unavailable a {
+            color: #167ac6;
+            text-decoration: none;
+        }
+    </style>
+    <script nonce="m9I9AzTucf3AgIFnhDP8yQ">
+        var ytcsi = {
+            gt: function(n) {
+                n = (n || "") + "data_";
+                return ytcsi[n] || (ytcsi[n] = {
+                    tick: {},
+                    info: {},
+                    gel: {
+                        preLoggedGelInfos: []
+                    }
+                })
+            },
+            now: window.performance && window.performance.timing && window.performance.now && window.performance.timing.navigationStart ? function() {
+                return window.performance.timing.navigationStart + window.performance.now()
+            } : function() {
+                return (new Date).getTime()
+            },
+            tick: function(l, t, n) {
+                var ticks = ytcsi.gt(n).tick;
+                var v = t || ytcsi.now();
+                if (ticks[l]) {
+                    ticks["_" + l] = ticks["_" + l] || [ticks[l]];
+                    ticks["_" + l].push(v)
+                }
+                ticks[l] =
+                    v
+            },
+            info: function(k, v, n) {
+                ytcsi.gt(n).info[k] = v
+            },
+            infoGel: function(p, n) {
+                ytcsi.gt(n).gel.preLoggedGelInfos.push(p)
+            },
+            setStart: function(t, n) {
+                ytcsi.tick("_start", t, n)
+            }
+        };
+        (function(w, d) {
+            function isGecko() {
+                if (!w.navigator) return false;
+                try {
+                    if (w.navigator.userAgentData && w.navigator.userAgentData.brands && w.navigator.userAgentData.brands.length) {
+                        var brands = w.navigator.userAgentData.brands;
+                        var i = 0;
+                        for (; i < brands.length; i++)
+                            if (brands[i] && brands[i].brand === "Firefox") return true;
+                        return false
+                    }
+                } catch (e) {
+                    setTimeout(function() {
+                        throw e;
+                    })
+                }
+                if (!w.navigator.userAgent) return false;
+                var ua = w.navigator.userAgent;
+                return ua.indexOf("Gecko") > 0 && ua.toLowerCase().indexOf("webkit") < 0 && ua.indexOf("Edge") <
+                    0 && ua.indexOf("Trident") < 0 && ua.indexOf("MSIE") < 0
+            }
+            ytcsi.setStart(w.performance ? w.performance.timing.responseStart : null);
+            var isPrerender = (d.visibilityState || d.webkitVisibilityState) == "prerender";
+            var vName = !d.visibilityState && d.webkitVisibilityState ? "webkitvisibilitychange" : "visibilitychange";
+            if (isPrerender) {
+                var startTick = function() {
+                    ytcsi.setStart();
+                    d.removeEventListener(vName, startTick)
+                };
+                d.addEventListener(vName, startTick, false)
+            }
+            if (d.addEventListener) d.addEventListener(vName, function() {
+                    ytcsi.tick("vc")
+                },
+                false);
+            if (isGecko()) {
+                var isHidden = (d.visibilityState || d.webkitVisibilityState) == "hidden";
+                if (isHidden) ytcsi.tick("vc")
+            }
+            var slt = function(el, t) {
+                setTimeout(function() {
+                    var n = ytcsi.now();
+                    el.loadTime = n;
+                    if (el.slt) el.slt()
+                }, t)
+            };
+            w.__ytRIL = function(el) {
+                if (!el.getAttribute("data-thumb"))
+                    if (w.requestAnimationFrame) w.requestAnimationFrame(function() {
+                        slt(el, 0)
+                    });
+                    else slt(el, 16)
+            }
+        })(window, document);
+    </script>
+    <script nonce="m9I9AzTucf3AgIFnhDP8yQ">
+        var ytcfg = {
+            d: function() {
+                return window.yt && yt.config_ || ytcfg.data_ || (ytcfg.data_ = {})
+            },
+            get: function(k, o) {
+                return k in ytcfg.d() ? ytcfg.d()[k] : o
+            },
+            set: function() {
+                var a = arguments;
+                if (a.length > 1) ytcfg.d()[a[0]] = a[1];
+                else {
+                    var k;
+                    for (k in a[0]) ytcfg.d()[k] = a[0][k]
+                }
+            }
+        };
+        ytcfg.set({
+            "CLIENT_CANARY_STATE": "none",
+            "DEVICE": "cbr\u003dChrome\u0026cbrver\u003d131.0.0.0\u0026ceng\u003dWebKit\u0026cengver\u003d537.36\u0026cos\u003dWindows\u0026cosver\u003d10.0\u0026cplatform\u003dDESKTOP",
+            "EVENT_ID": "nNCBZ9mBCN_az7sPoqLwsQU",
+            "EXPERIMENT_FLAGS": {
+                "H5_enable_full_pacf_logging": true,
+                "H5_use_async_logging": true,
+                "ab_det_apb_b": true,
+                "ab_det_el_h": true,
+                "ab_fk_sk_cl": true,
+                "ab_sa_ef": true,
+                "action_companion_center_align_description": true,
+                "allow_skip_networkless": true,
+                "always_send_and_write": true,
+                "att_web_record_metrics": true,
+                "bottom_sheet_layout_wiz_content": true,
+                "cancel_pending_navs": true,
+                "clean_up_manual_attribution_header": true,
+                "clear_user_partitioned_ls": true,
+                "cow_optimize_idom_compat": true,
+                "csi_config_handling_infra": true,
+                "csi_on_gel": true,
+                "deprecate_csi_has_info": true,
+                "deprecate_pair_servlet_enabled": true,
+                "desktop_notification_set_title_bar": true,
+                "desktop_sparkles_light_cta_button": true,
+                "disable_cached_masthead_data": true,
+                "disable_child_node_auto_formatted_strings": true,
+                "disable_enf_isd": true,
+                "disable_log_to_visitor_layer": true,
+                "disable_pacf_logging_for_memory_limited_tv": true,
+                "disable_safari_ui_status_check": true,
+                "disable_simple_mixed_direction_formatted_strings": true,
+                "embeds_disable_play_button_ve_focus_check": true,
+                "embeds_enable_emc3ds_woyt_counterfactual": true,
+                "embeds_web_nwl_disable_nocookie": true,
+                "enable_ab_report_on_errorscreen": true,
+                "enable_ab_rp_int": true,
+                "enable_active_view_display_ad_renderer_web_home": true,
+                "enable_ad_context_in_vss_pings": true,
+                "enable_async_ab_enf": true,
+                "enable_client_creator_goal_ticker_bar_revamp": true,
+                "enable_client_only_wiz_direct_reactions": true,
+                "enable_client_only_wiz_flush_queue_fix": true,
+                "enable_client_only_wiz_ordered_reaction_execution": true,
+                "enable_cow_info_csi": true,
+                "enable_docked_chat_messages": true,
+                "enable_entity_store_from_dependency_injection": true,
+                "enable_eom_webview_header": true,
+                "enable_first_party_auth_v2": true,
+                "enable_flow_logging_p4e": true,
+                "enable_fully_reactive_badge_shape": true,
+                "enable_ik_opt": true,
+                "enable_mixed_direction_formatted_strings": true,
+                "enable_open_in_new_tab_icon_for_short_dr_for_desktop_search": true,
+                "enable_pacf_slot_asde_infeed_h5": true,
+                "enable_pacf_slot_asde_player_byte_h5": true,
+                "enable_pacf_slot_asde_player_byte_h5_TV": true,
+                "enable_persistent_device_token": true,
+                "enable_pl_r_c_s": true,
+                "enable_pl_r_si_fa": true,
+                "enable_populate_att_psd_in_abe_feedback": true,
+                "enable_populate_psd_in_abe_feedback": true,
+                "enable_sdf_companion_h5": true,
+                "enable_sdf_in_player_video_h5": true,
+                "enable_sdf_midroll_postroll_player_bytes_video_h5": true,
+                "enable_sdf_preroll_player_bytes_video_h5": true,
+                "enable_sdf_preroll_player_bytes_video_tv": true,
+                "enable_skip_ad_guidance_prompt": true,
+                "enable_skippable_ads_for_unplugged_ad_pod": true,
+                "enable_smearing_expansion_dai": true,
+                "enable_third_party_info": true,
+                "enable_video_display_compact_button_group_for_desktop_search": true,
+                "enable_watch_next_pause_autoplay_lact": true,
+                "enable_web_96_bit_csn": true,
+                "enable_web_home_top_landscape_image_layout_level_click": true,
+                "enable_web_tiered_gel": true,
+                "enable_window_constrained_buy_flow_dialog": true,
+                "enable_ypc_spinners": true,
+                "enable_yt_ata_iframe_authuser": true,
+                "err_on_pl_r_c": true,
+                "export_networkless_options": true,
+                "fill_single_video_with_notify_to_lasr": true,
+                "fix_isd_logging": true,
+                "h5_companion_enable_adcpn_macro_substitution_for_click_pings": true,
+                "h5_inplayer_enable_adcpn_macro_substitution_for_click_pings": true,
+                "h5_reset_cache_and_filter_before_update_masthead": true,
+                "hide_endpoint_overflow_on_ytd_display_ad_renderer": true,
+                "html5_enable_single_video_vod_ivar_on_pacf": true,
+                "html5_log_trigger_events_with_debug_data": true,
+                "il_attach_cache_limit": true,
+                "il_use_view_model_logging_context": true,
+                "is_browser_support_for_webcam_streaming": true,
+                "json_condensed_response": true,
+                "kev_adb_pg": true,
+                "kevlar_dropdown_fix": true,
+                "kevlar_gel_error_routing": true,
+                "kevlar_guide_refresh": true,
+                "live_chat_enable_controller_extraction": true,
+                "live_chat_enable_rta_manager": true,
+                "live_chat_increased_min_height": true,
+                "log_click_with_layer_from_element_in_command_handler": true,
+                "log_errors_through_nwl_on_retry": true,
+                "mdx_enable_privacy_disclosure_ui": true,
+                "mdx_load_cast_api_bootstrap_script": true,
+                "migrate_events_to_ts": true,
+                "migrate_remaining_web_ad_badges_to_innertube": true,
+                "mweb_deprecate_skip_ve_logging": true,
+                "mweb_enable_embeds_video_details": true,
+                "mweb_enable_keto_batch_player_primary_controls": true,
+                "mweb_enable_keto_batch_player_wrappers": true,
+                "mweb_modern_player_controls_tap_target_ui": true,
+                "mweb_modern_typography": true,
+                "mweb_shorts_comments_panel_id_change": true,
+                "net_pings_use_fetch": true,
+                "networkless_logging": true,
+                "new_csn_storage_design": true,
+                "no_client_ve_attach_unless_shown": true,
+                "nwl_send_from_memory_when_online": true,
+                "pageid_as_header_web": true,
+                "polymer_bad_build_labels": true,
+                "polymer_verifiy_app_state": true,
+                "qoe_send_and_write": true,
+                "read_data_from_web_component_wrapper": true,
+                "remove_masthead_channel_banner_on_refresh": true,
+                "replace_client_url_parsing_with_server_signal": true,
+                "replace_closure_window_with_updated_ytwindow_in_studio": true,
+                "scheduler_use_raf_by_default": true,
+                "service_worker_enabled": true,
+                "service_worker_push_enabled": true,
+                "service_worker_push_home_page_prompt": true,
+                "service_worker_push_watch_page_prompt": true,
+                "shared_enable_sink_wrapping": true,
+                "shell_load_gcf": true,
+                "shorten_initial_gel_batch_timeout": true,
+                "skip_invalid_ytcsi_ticks": true,
+                "skip_setting_info_in_csi_data_object": true,
+                "smarter_ve_dedupping": true,
+                "suppress_error_204_logging": true,
+                "transport_use_scheduler": true,
+                "trigger_impression_pings_on_view_search_desktop": true,
+                "update_chrome_api_monitoring_allowed_features": true,
+                "use_color_palettes_modern_collections_v2": true,
+                "use_core_sm": true,
+                "use_csi_stp_handler": true,
+                "use_event_time_ms_header": true,
+                "use_fifo_for_networkless": true,
+                "use_infogel_early_logging": true,
+                "use_new_in_memory_storage": true,
+                "use_player_abuse_bg_library": true,
+                "use_request_time_ms_header": true,
+                "use_session_based_sampling": true,
+                "use_ts_visibilitylogger": true,
+                "use_watch_fragments2": true,
+                "vss_final_ping_send_and_write": true,
+                "vss_playback_use_send_and_write": true,
+                "warm_load_nav_start_web": true,
+                "web_always_load_chat_support": true,
+                "web_api_url": true,
+                "web_csi_action_sampling_enabled": true,
+                "web_dedupe_ve_grafting": true,
+                "web_enable_ab_em_rsp": true,
+                "web_enable_ab_rsp_cl": true,
+                "web_enable_abd_ref": true,
+                "web_enable_course_icon_update": true,
+                "web_enable_error_204": true,
+                "web_gcf_hashes_innertube": true,
+                "web_gel_timeout_cap": true,
+                "web_masthead_visited_channel_color_fix": true,
+                "web_one_platform_error_handling": true,
+                "web_onesie_omit_api_key": true,
+                "web_prefetch_preload_video": true,
+                "web_resizable_advertiser_banner_on_masthead_safari_fix": true,
+                "web_yt_config_context": true,
+                "web_yt_net_omit_api_key": true,
+                "webfe_disable_ab_em_plb": true,
+                "wiz_diff_overwritable": true,
+                "wiz_memoize_stamper_items": true,
+                "wiz_prevent_watched_double_logging": true,
+                "wiz_use_generic_logging_infra": true,
+                "woffle_used_state_report": true,
+                "ytidb_clear_embedded_player": true,
+                "H5_async_logging_delay_ms": 30000.0,
+                "autoplay_pause_by_lact_sampling_fraction": 0.0,
+                "log_window_onerror_fraction": 0.1,
+                "tv_pacf_logging_sample_rate": 0.01,
+                "web_system_health_fraction": 0.01,
+                "ytidb_transaction_ended_event_rate_limit": 0.02,
+                "autoplay_pause_by_lact_sec": 0,
+                "botguard_async_snapshot_timeout_ms": 3000,
+                "check_navigator_accuracy_timeout_ms": 0,
+                "compression_disable_point": 10,
+                "gel_min_batch_size": 3,
+                "gel_queue_timeout_max_ms": 60000,
+                "hide_cta_for_home_web_video_ads_animate_in_time": 2,
+                "initial_gel_batch_timeout": 2000,
+                "max_body_size_to_compress": 500000,
+                "max_prefetch_window_sec_for_livestream_optimization": 10,
+                "min_prefetch_offset_sec_for_livestream_optimization": 20,
+                "network_polling_interval": 30000,
+                "prefetch_comments_ms_after_video": 0,
+                "send_config_hash_timer": 0,
+                "service_worker_push_logged_out_prompt_watches": -1,
+                "service_worker_push_prompt_cap": -1,
+                "service_worker_push_prompt_delay_microseconds": 3888000000000,
+                "slow_compressions_before_abandon_count": 4,
+                "swatcheroo_pbs_max_delay_ms": 3000,
+                "web_foreground_heartbeat_interval_ms": 28000,
+                "web_gel_debounce_ms": 10000,
+                "web_logging_max_batch": 100,
+                "wil_icon_max_concurrent_fetches": 9999,
+                "ytidb_remake_db_retries": 3,
+                "ytidb_reopen_db_retries": 3,
+                "WebClientReleaseProcessCritical__youtube_embeds_client_version_override": "",
+                "embeds_web_synth_ch_headers_banned_urls_regex": "",
+                "il_payload_scraping": "",
+                "live_chat_unicode_emoji_json_url": "https://www.gstatic.com/youtube/img/emojis/emojis-svg-9.json",
+                "service_worker_push_force_notification_prompt_tag": "1",
+                "service_worker_scope": "/",
+                "web_client_version_override": "",
+                "kevlar_command_handler_command_banlist": [],
+                "web_op_signal_type_banlist": []
+            },
+            "GAPI_HINT_PARAMS": "m;/_/scs/abc-static/_/js/k\u003dgapi.gapi.en.l2ZUC8FxqV8.O/d\u003d1/rs\u003dAHpOoo9xAAkaXO7Lqf7-9uTpZLtrkpWaXQ/m\u003d__features__",
+            "GAPI_HOST": "https://apis.google.com",
+            "GAPI_LOCALE": "en_US",
+            "GL": "IN",
+            "HL": "en",
+            "HTML_DIR": "ltr",
+            "HTML_LANG": "en",
+            "INNERTUBE_API_KEY": "AIzaSyAO_FJ2SlqU8Q4STEHLGCilw_Y9_11qcW8",
+            "INNERTUBE_API_VERSION": "v1",
+            "INNERTUBE_CLIENT_NAME": "WEB_EMBEDDED_PLAYER",
+            "INNERTUBE_CLIENT_VERSION": "1.20250107.01.00",
+            "INNERTUBE_CONTEXT": {
+                "client": {
+                    "hl": "en",
+                    "gl": "IN",
+                    "remoteHost": "2401:4900:4de0:9453:3d4f:9b72:e412:9821",
+                    "deviceMake": "",
+                    "deviceModel": "",
+                    "visitorData": "CgtiUkZkXzd0UldaQSicoYe8BjIKCgJJThIEGgAgYw%3D%3D",
+                    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36,gzip(gfe)",
+                    "clientName": "WEB_EMBEDDED_PLAYER",
+                    "clientVersion": "1.20250107.01.00",
+                    "osName": "Windows",
+                    "osVersion": "10.0",
+                    "originalUrl": "https://www.youtube.com/embed/vOJ_3WuGrzU?wmode\u003dopaque\u0026widget_referrer\u003dhttps%3A%2F%2Fwww.fitx120.com%2F\u0026enablejsapi\u003d1\u0026origin\u003dhttps%3A%2F%2Fcdn.embedly.com\u0026widgetid\u003d1",
+                    "platform": "DESKTOP",
+                    "clientFormFactor": "UNKNOWN_FORM_FACTOR",
+                    "configInfo": {
+                        "appInstallData": "CJyhh7wGEOW5sQUQ0-GvBRCUu84cEJnS_xIQxNixBRCazrEFEPyyzhwQmZixBRDRlM4cEIHWsQUQwLfOHBCAvc4cEMHNsQUQpsDOHBCZjbEFEOvo_hIQvbauBRDI2LEFELfq_hIQndCwBRDJ968FEOeazhwQ5s-xBRCuj_8SEPirsQUQiOOvBRComrAFEMnmsAUQksuxBRCDw7EFELfvrwUQ9quwBRDftM4cEIvUsQUQ7bmxBRDZqs4cEMzfrgUQ07nOHBCvws4cEL2ZsAUQq57OHBCKobEFEIzQsQUQj8OxBRCSuM4cEMHCzhwQotSxBRCO17EFELekzhwQvoqwBRCFp7EFEIO9zhwQlP6wBRDG2LEFEMrYsQUQ-rjOHBCuwc4cEMK3zhwQ8ZywBRDerbEFEOrDrwUQytSxBRDBq84cEKKjzhwQiIewBRDnqM4cEI7QsQUQh8OxBRDevM4cEIHDsQUQppOxBRDQjbAFEI3UsQUQoJrOHCocQ0FNU0R4VU0tWnEtRE9IZGhRcWhfd1FkQnc9PQ%3D%3D"
+                    },
+                    "browserName": "Chrome",
+                    "browserVersion": "131.0.0.0",
+                    "acceptHeader": "text/html,application/xhtml+xml,application/xml;q\u003d0.9,image/avif,image/webp,image/apng,*/*;q\u003d0.8,application/signed-exchange;v\u003db3;q\u003d0.7",
+                    "deviceExperimentId": "ChxOelExT0RRM01UZ3lOemN4TVRnMU16STRNQT09EJyhh7wGGJyhh7wG",
+                    "rolloutToken": "CNbL3YrH4o6TLxD1pp26x-yKAxj1pp26x-yKAw%3D%3D"
+                },
+                "user": {
+                    "lockedSafetyMode": false
+                },
+                "request": {
+                    "useSsl": true
+                },
+                "clickTracking": {
+                    "clickTrackingParams": "IhMI2b+Ji8nsigMVX+1zAR0iETxW"
+                }
+            },
+            "INNERTUBE_CONTEXT_CLIENT_NAME": 56,
+            "INNERTUBE_CONTEXT_CLIENT_VERSION": "1.20250107.01.00",
+            "INNERTUBE_CONTEXT_GL": "IN",
+            "INNERTUBE_CONTEXT_HL": "en",
+            "LATEST_ECATCHER_SERVICE_TRACKING_PARAMS": {
+                "client.name": "WEB_EMBEDDED_PLAYER"
+            },
+            "LOGGED_IN": true,
+            "PAGE_BUILD_LABEL": "youtube.player.web_20250107_01_RC00",
+            "PAGE_CL": 713071505,
+            "SERVER_NAME": "WebFE",
+            "SESSION_INDEX": "0",
+            "VISITOR_DATA": "CgtiUkZkXzd0UldaQSicoYe8BjIKCgJJThIEGgAgYw%3D%3D",
+            "WEB_PLAYER_CONTEXT_CONFIGS": {
+                "WEB_PLAYER_CONTEXT_CONFIG_ID_EMBEDDED_PLAYER": {
+                    "rootElementId": "movie_player",
+                    "jsUrl": "/s/player/3ede36f2/player_ias.vflset/en_US/base.js",
+                    "cssUrl": "/s/player/3ede36f2/www-player.css",
+                    "contextId": "WEB_PLAYER_CONTEXT_CONFIG_ID_EMBEDDED_PLAYER",
+                    "eventLabel": "embedded",
+                    "contentRegion": "IN",
+                    "hl": "en_US",
+                    "hostLanguage": "en",
+                    "innertubeApiKey": "AIzaSyAO_FJ2SlqU8Q4STEHLGCilw_Y9_11qcW8",
+                    "innertubeApiVersion": "v1",
+                    "innertubeContextClientVersion": "1.20250107.01.00",
+                    "device": {
+                        "brand": "",
+                        "model": "",
+                        "browser": "Chrome",
+                        "browserVersion": "131.0.0.0",
+                        "os": "Windows",
+                        "osVersion": "10.0",
+                        "platform": "DESKTOP",
+                        "interfaceName": "WEB_EMBEDDED_PLAYER",
+                        "interfaceVersion": "1.20250107.01.00"
+                    },
+                    "serializedExperimentIds": "24004644,24439361,24566687,51010235,51017346,51053689,51063643,51098299,51101170,51145218,51157411,51176511,51204329,51222382,51222973,51230478,51236019,51237842,51241028,51248734,51255676,51256084,51276557,51276565,51287196,51296439,51298020,51299710,51299724,51303667,51303669,51303789,51304155,51305839,51310742,51313767,51316747,51321689,51322669,51326932,51327613,51333879,51335928,51337186,51340662,51343368,51345629,51353393,51355679,51357475,51361727,51362643,51362674,51365987,51366423,51374438,51376330",
+                    "serializedExperimentFlags": "H5_async_logging_delay_ms\u003d30000.0\u0026H5_enable_full_pacf_logging\u003dtrue\u0026H5_use_async_logging\u003dtrue\u0026a11y_h5_associate_survey_question\u003dtrue\u0026ab_det_apb_b\u003dtrue\u0026ab_det_el_h\u003dtrue\u0026ab_fk_sk_cl\u003dtrue\u0026ab_sa_ef\u003dtrue\u0026action_companion_center_align_description\u003dtrue\u0026ad_pod_disable_companion_persist_ads_quality\u003dtrue\u0026allow_drm_override\u003dtrue\u0026allow_live_autoplay\u003dtrue\u0026allow_poltergust_autoplay\u003dtrue\u0026allow_skip_networkless\u003dtrue\u0026allow_vp9_1080p_mq_enc\u003dtrue\u0026always_send_and_write\u003dtrue\u0026att_web_record_metrics\u003dtrue\u0026autoplay_time\u003d10000\u0026autoplay_time_for_fullscreen\u003d-1\u0026autoplay_time_for_music_content\u003d-1\u0026bg_vm_reinit_threshold\u003d7200000\u0026blocked_packages_for_sps\u003d[]\u0026botguard_async_snapshot_timeout_ms\u003d3000\u0026bottom_sheet_layout_wiz_content\u003dtrue\u0026captions_url_add_ei\u003dtrue\u0026check_navigator_accuracy_timeout_ms\u003d0\u0026clean_player_style_fix_on_web\u003dtrue\u0026clean_up_manual_attribution_header\u003dtrue\u0026clear_user_partitioned_ls\u003dtrue\u0026cobalt_h5vcc_h_t_t_p3\u003d0\u0026cobalt_h5vcc_media_dot_async_release_media_codec_bridge\u003d0\u0026cobalt_h5vcc_media_dot_max_audio_samples_per_write\u003d0\u0026cobalt_h5vcc_media_dot_set_async_release_media_codec_bridge_timeout_seconds\u003d-1\u0026cobalt_h5vcc_media_element_dot_enable_using_media_source_attachment_methods\u003d0\u0026cobalt_h5vcc_media_element_dot_enable_using_media_source_buffered_range\u003d0\u0026cobalt_h5vcc_x_h_r_dot_enable_fetch_buffer_pool\u003d0\u0026compression_disable_point\u003d10\u0026cow_optimize_idom_compat\u003dtrue\u0026csi_config_handling_infra\u003dtrue\u0026csi_on_gel\u003dtrue\u0026dash_manifest_version\u003d5\u0026debug_bandaid_hostname\u003d\u0026debug_sherlog_username\u003d\u0026deprecate_22\u003dtrue\u0026deprecate_csi_has_info\u003dtrue\u0026deprecate_delay_ping\u003dtrue\u0026deprecate_pair_servlet_enabled\u003dtrue\u0026desktop_sparkles_light_cta_button\u003dtrue\u0026disable_ad_duration_remaining_for_instream_video_ads\u003dtrue\u0026disable_ad_preview_for_instream_ads\u003dtrue\u0026disable_cached_masthead_data\u003dtrue\u0026disable_channel_id_check_for_suspended_channels\u003dtrue\u0026disable_child_node_auto_formatted_strings\u003dtrue\u0026disable_enf_isd\u003dtrue\u0026disable_log_to_visitor_layer\u003dtrue\u0026disable_mdx_connection_in_mdx_module_for_music_web\u003dtrue\u0026disable_pacf_logging_for_memory_limited_tv\u003dtrue\u0026disable_reduced_fullscreen_autoplay_countdown_for_minors\u003dtrue\u0026disable_reel_item_watch_format_filtering\u003dtrue\u0026disable_rounding_ad_notify\u003dtrue\u0026disable_safari_ui_status_check\u003dtrue\u0026disable_simple_mixed_direction_formatted_strings\u003dtrue\u0026disable_threegpp_progressive_formats\u003dtrue\u0026edge_encryption_fill_primary_key_version\u003dtrue\u0026embeds_disable_play_button_ve_focus_check\u003dtrue\u0026embeds_enable_emc3ds_woyt_counterfactual\u003dtrue\u0026embeds_enable_full_length_inline_muted_autoplay\u003dtrue\u0026embeds_enable_muted_autoplay\u003dtrue\u0026embeds_web_enable_ad_skipped_event_publishing\u003dtrue\u0026embeds_web_enable_havs_getwatchnext\u003dtrue\u0026embeds_web_enable_info_panel_sizing_fix\u003dtrue\u0026embeds_web_enable_load_player_from_page_show\u003dtrue\u0026embeds_web_enable_ve_conversion_logging_tracking_no_allow_list\u003dtrue\u0026embeds_web_enable_webfe_always_call_gep\u003dtrue\u0026embeds_web_lite_mode\u003d1\u0026embeds_web_nwl_disable_nocookie\u003dtrue\u0026embeds_web_synth_ch_headers_banned_urls_regex\u003d\u0026enable_ab_report_on_errorscreen\u003dtrue\u0026enable_ab_rp_int\u003dtrue\u0026enable_active_view_display_ad_renderer_web_home\u003dtrue\u0026enable_active_view_lr_shorts_video\u003dtrue\u0026enable_active_view_web_shorts_video\u003dtrue\u0026enable_ad_context_in_vss_pings\u003dtrue\u0026enable_ad_cpn_macro_substitution_for_click_pings\u003dtrue\u0026enable_ad_pod_index_autohide\u003dtrue\u0026enable_ad_ux_ready_api_independency\u003dtrue\u0026enable_app_promo_endcap_eml_on_tablet\u003dtrue\u0026enable_async_ab_enf\u003dtrue\u0026enable_cast_for_web_unplugged\u003dtrue\u0026enable_cast_on_music_web\u003dtrue\u0026enable_client_creator_goal_ticker_bar_revamp\u003dtrue\u0026enable_client_only_wiz_direct_reactions\u003dtrue\u0026enable_client_only_wiz_flush_queue_fix\u003dtrue\u0026enable_client_only_wiz_ordered_reaction_execution\u003dtrue\u0026enable_client_page_id_header_for_first_party_pings\u003dtrue\u0026enable_cookie_reissue_iframe\u003dtrue\u0026enable_cow_info_csi\u003dtrue\u0026enable_cta_banner_on_unplugged_lr\u003dtrue\u0026enable_dark_mode_style_endcap\u003dtrue\u0026enable_dark_mode_style_endcap_timed_pie_countdown\u003dtrue\u0026enable_dsa_ad_badge_for_action_endcap_on_android\u003dtrue\u0026enable_dsa_ad_badge_for_action_endcap_on_ios\u003dtrue\u0026enable_dsa_ad_badge_for_action_endcap_on_web\u003dtrue\u0026enable_dsa_innertube_for_action_endcap_on_mobile\u003dtrue\u0026enable_dsa_innertube_for_action_endcap_on_web\u003dtrue\u0026enable_entity_store_from_dependency_injection\u003dtrue\u0026enable_eom_webview_header\u003dtrue\u0026enable_error_corrections_infocard_web_client\u003dtrue\u0026enable_error_corrections_infocards_icon_web\u003dtrue\u0026enable_eviction_protection_for_bulleit\u003dtrue\u0026enable_first_party_auth_v2\u003dtrue\u0026enable_flow_logging_p4e\u003dtrue\u0026enable_fully_reactive_badge_shape\u003dtrue\u0026enable_h5_shorts_ad_terminal_events\u003dtrue\u0026enable_ik_opt\u003dtrue\u0026enable_kabuki_comments_on_shorts\u003ddisabled\u0026enable_live_premiere_web_player_indicator\u003dtrue\u0026enable_lr_discovery_pings_ad_mt_macro\u003dtrue\u0026enable_lr_discovery_video_abandon_pings\u003dtrue\u0026enable_mixed_direction_formatted_strings\u003dtrue\u0026enable_modern_skip_button_on_web\u003dtrue\u0026enable_mweb_livestream_ui_update\u003dtrue\u0026enable_new_paid_product_placement\u003dtrue\u0026enable_open_in_new_tab_icon_for_short_dr_for_desktop_search\u003dtrue\u0026enable_out_of_stock_text_all_surfaces\u003dtrue\u0026enable_pacf_slot_asde_infeed_h5\u003dtrue\u0026enable_pacf_slot_asde_player_byte_h5\u003dtrue\u0026enable_pacf_slot_asde_player_byte_h5_TV\u003dtrue\u0026enable_persistent_device_token\u003dtrue\u0026enable_pl_r_c_s\u003dtrue\u0026enable_pl_r_si_fa\u003dtrue\u0026enable_populate_att_psd_in_abe_feedback\u003dtrue\u0026enable_populate_psd_in_abe_feedback\u003dtrue\u0026enable_progres_commands_lr_feeds\u003dtrue\u0026enable_qoe_reloaded_category\u003dtrue\u0026enable_sdf_companion_h5\u003dtrue\u0026enable_sdf_in_player_video_h5\u003dtrue\u0026enable_sdf_midroll_postroll_player_bytes_video_h5\u003dtrue\u0026enable_sdf_preroll_player_bytes_video_h5\u003dtrue\u0026enable_sdf_preroll_player_bytes_video_tv\u003dtrue\u0026enable_server_driven_abr\u003dtrue\u0026enable_server_driven_abr_for_backgroundable\u003dtrue\u0026enable_server_driven_abr_url_generation\u003dtrue\u0026enable_server_driven_readahead\u003dtrue\u0026enable_set_endcap_thumbnail_from_layout\u003dtrue\u0026enable_skip_ad_guidance_prompt\u003dtrue\u0026enable_skip_to_next_messaging\u003dtrue\u0026enable_skippable_ads_for_unplugged_ad_pod\u003dtrue\u0026enable_smearing_expansion_dai\u003dtrue\u0026enable_third_party_info\u003dtrue\u0026enable_unified_action_endcap_on_web\u003dtrue\u0026enable_video_display_compact_button_group_for_desktop_search\u003dtrue\u0026enable_web_96_bit_csn\u003dtrue\u0026enable_web_home_top_landscape_image_layout_level_click\u003dtrue\u0026enable_web_media_session_metadata_fix\u003dtrue\u0026enable_web_player_player_in_bar_feature\u003dtrue\u0026enable_web_tiered_gel\u003dtrue\u0026enable_write_dfss_metadata_to_ustreamer_config\u003dtrue\u0026enable_yt_ata_iframe_authuser\u003dtrue\u0026enable_ytv_csdai_vp9\u003dtrue\u0026enabled_asd_timeline\u003dtrue\u0026err_on_pl_r_c\u003dtrue\u0026error_message_for_gsuite_network_restrictions\u003dtrue\u0026export_networkless_options\u003dtrue\u0026external_fullscreen_with_edu\u003dtrue\u0026fill_live_request_config_in_ustreamer_config\u003dtrue\u0026fill_single_video_with_notify_to_lasr\u003dtrue\u0026filter_vp9_for_live_dai\u003dtrue\u0026fix_ads_tracking_for_swf_config_deprecation_mweb\u003dtrue\u0026fix_h5_toggle_button_a11y\u003dtrue\u0026fix_isd_logging\u003dtrue\u0026fix_survey_color_contrast_on_destop\u003dtrue\u0026fix_toggle_button_role_for_ad_components\u003dtrue\u0026fix_web_instream_survey_question_aria_label\u003dtrue\u0026fresca_polling_delay_override\u003d0\u0026gab_return_sabr_ssdai_config\u003dtrue\u0026gel_min_batch_size\u003d3\u0026gel_queue_timeout_max_ms\u003d60000\u0026gvi_channel_client_screen\u003dtrue\u0026h5_companion_enable_adcpn_macro_substitution_for_click_pings\u003dtrue\u0026h5_enable_ad_mbs\u003dtrue\u0026h5_inplayer_enable_adcpn_macro_substitution_for_click_pings\u003dtrue\u0026h5_reset_cache_and_filter_before_update_masthead\u003dtrue\u0026heatseeker_decoration_threshold\u003d0.0\u0026hfr_dropped_framerate_fallback_threshold\u003d0\u0026hide_cta_for_home_web_video_ads_animate_in_time\u003d2\u0026hide_endpoint_overflow_on_ytd_display_ad_renderer\u003dtrue\u0026html5_ad_timeout_ms\u003d0\u0026html5_adaptation_step_count\u003d0\u0026html5_add_dai_smearing_to_qoe\u003dtrue\u0026html5_ads_preroll_lock_timeout_delay_ms\u003d15000\u0026html5_allow_video_keyframe_without_audio\u003dtrue\u0026html5_apply_min_failures\u003dtrue\u0026html5_apply_start_time_within_ads_for_ssdai_transitions\u003dtrue\u0026html5_atr_disable_force_fallback\u003dtrue\u0026html5_attach_num_random_bytes_to_bandaid\u003d0\u0026html5_attach_po_token_to_bandaid\u003dtrue\u0026html5_autonav_cap_idle_secs\u003d0\u0026html5_autonav_quality_cap\u003d720\u0026html5_autoplay_default_quality_cap\u003d0\u0026html5_auxiliary_estimate_weight\u003d0.0\u0026html5_av1_ordinal_cap\u003d0\u0026html5_block_pip_safari_delay\u003d0\u0026html5_bypass_contention_secs\u003d0.0\u0026html5_byterate_soft_cap\u003d0\u0026html5_cache_request_key\u003d\u0026html5_check_for_idle_network_interval_ms\u003d-1\u0026html5_check_video_data_errors_before_playback_start\u003dtrue\u0026html5_chipset_soft_cap\u003d8192\u0026html5_cobalt_audio_write_ahead_ms\u003d0\u0026html5_cobalt_override_quic\u003d0\u0026html5_consume_all_buffered_bytes_one_poll\u003dtrue\u0026html5_consume_ssdai_info_with_streaming\u003dtrue\u0026html5_continuous_goodput_probe_interval_ms\u003d0\u0026html5_d6de4_cloud_project_number\u003d868618676952\u0026html5_d6de4_defer_timeout_ms\u003d0\u0026html5_de_dupe_content_video_loads_in_lifecycle_api\u003dtrue\u0026html5_debug_data_log_probability\u003d0.0\u0026html5_decode_to_texture_cap\u003dtrue\u0026html5_default_ad_gain\u003d0.5\u0026html5_default_av1_threshold\u003d0\u0026html5_default_quality_cap\u003d0\u0026html5_defer_fetch_att_ms\u003d0\u0026html5_delayed_retry_count\u003d1\u0026html5_delayed_retry_delay_ms\u003d5000\u0026html5_deprecate_adservice\u003dtrue\u0026html5_deprecate_manifestful_fallback\u003dtrue\u0026html5_deprecate_video_tag_pool\u003dtrue\u0026html5_desktop_vr180_allow_panning\u003dtrue\u0026html5_df_check_interval_ms\u003d0\u0026html5_df_downgrade_thresh\u003d0.6\u0026html5_disable_av1_arm_check\u003dtrue\u0026html5_disable_connection_issue_event\u003dtrue\u0026html5_disable_move_pssh_to_moov\u003dtrue\u0026html5_disable_non_contiguous\u003dtrue\u0026html5_displayed_frame_rate_downgrade_threshold\u003d45\u0026html5_dispose_modules_in_order\u003dtrue\u0026html5_drm_byterate_soft_cap\u003d0\u0026html5_drm_check_all_key_error_states\u003dtrue\u0026html5_drm_cpi_license_key\u003dtrue\u0026html5_drm_live_byterate_soft_cap\u003d0\u0026html5_early_media_for_sharper_shorts\u003dtrue\u0026html5_enable_ac3\u003dtrue\u0026html5_enable_audio_track_stickiness\u003dtrue\u0026html5_enable_caption_changes_for_mosaic\u003dtrue\u0026html5_enable_client_hints_override\u003dtrue\u0026html5_enable_composite_embargo\u003dtrue\u0026html5_enable_d6de4\u003dtrue\u0026html5_enable_d6de4_cold_start_and_error\u003dtrue\u0026html5_enable_d6de4_idle_priority_job\u003dtrue\u0026html5_enable_drc\u003dtrue\u0026html5_enable_drc_toggle_api\u003dtrue\u0026html5_enable_eac3\u003dtrue\u0026html5_enable_embedded_player_visibility_signals\u003dtrue\u0026html5_enable_non_notify_composite_vod_lsar_pacf\u003dtrue\u0026html5_enable_oduc\u003dtrue\u0026html5_enable_sabr_host_fallback\u003dtrue\u0026html5_enable_single_video_vod_ivar_on_pacf\u003dtrue\u0026html5_enable_sps_non_fatal_logs\u003dtrue\u0026html5_enable_sps_retry_backoff_ms\u003d0\u0026html5_enable_tvos_dash\u003dtrue\u0026html5_enable_tvos_encrypted_vp9\u003dtrue\u0026html5_enable_widevine_for_alc\u003dtrue\u0026html5_enable_widevine_for_fast_linear\u003dtrue\u0026html5_encourage_array_coalescing\u003dtrue\u0026html5_entity_id_simplified_preferred_record_size\u003d50\u0026html5_fix_multi_audio_offline_playback\u003dtrue\u0026html5_fixed_media_duration_for_request\u003d0\u0026html5_gapless_ended_transition_buffer_ms\u003d200\u0026html5_gapless_handoff_close_end_long_rebuffer_cfl\u003dtrue\u0026html5_gapless_handoff_close_end_long_rebuffer_delay_ms\u003d0\u0026html5_gapless_loop_seek_offset_in_milli\u003d0\u0026html5_gapless_slice_append_stuck_cfl\u003dtrue\u0026html5_gapless_slice_append_stuck_delay_ms\u003d0\u0026html5_gapless_slow_seek_cfl\u003dtrue\u0026html5_gapless_slow_seek_delay_ms\u003d0\u0026html5_gapless_slow_start_delay_ms\u003d0\u0026html5_generate_session_po_token\u003dtrue\u0026html5_gl_fps_threshold\u003d0\u0026html5_hdcp_probing_stream_url\u003d\u0026html5_head_miss_secs\u003d0.0\u0026html5_hfr_quality_cap\u003d0\u0026html5_high_res_logging_percent\u003d0.01\u0026html5_hopeless_secs\u003d0\u0026html5_idle_rate_limit_ms\u003d0\u0026html5_innertube_heartbeats_for_fairplay\u003dtrue\u0026html5_innertube_heartbeats_for_playready\u003dtrue\u0026html5_innertube_heartbeats_for_widevine\u003dtrue\u0026html5_ios4_seek_above_zero\u003dtrue\u0026html5_ios7_force_play_on_stall\u003dtrue\u0026html5_ios_force_seek_to_zero_on_stop\u003dtrue\u0026html5_jumbo_mobile_subsegment_readahead_target\u003d3.0\u0026html5_jumbo_ull_nonstreaming_mffa_ms\u003d4000\u0026html5_jumbo_ull_subsegment_readahead_target\u003d1.3\u0026html5_kabuki_drm_live_51_default_off\u003dtrue\u0026html5_kaios_max_resolution\u003d0\u0026html5_license_constraint_delay\u003d5000\u0026html5_lifa_log_xvt_before_reload\u003dtrue\u0026html5_live_abr_head_miss_fraction\u003d0.0\u0026html5_live_abr_repredict_fraction\u003d0.0\u0026html5_live_chunk_readahead_proxima_override\u003d0\u0026html5_live_low_latency_bandwidth_window\u003d0.0\u0026html5_live_normal_latency_bandwidth_window\u003d0.0\u0026html5_live_quality_cap\u003d0\u0026html5_live_ultra_low_latency_bandwidth_window\u003d0.0\u0026html5_liveness_drift_chunk_override\u003d0\u0026html5_liveness_drift_proxima_override\u003d0\u0026html5_log_audio_abr\u003dtrue\u0026html5_log_audio_switching_latency\u003dtrue\u0026html5_log_experiment_id_from_player_response_to_ctmp\u003d\u0026html5_log_first_ssdai_requests_killswitch\u003dtrue\u0026html5_log_rebuffer_events\u003d5\u0026html5_log_trigger_events_with_debug_data\u003dtrue\u0026html5_log_vss_extra_lr_cparams_freq\u003d\u0026html5_long_rebuffer_jiggle_cmt_delay_ms\u003d0\u0026html5_long_rebuffer_ssap_clip_not_match_delay_ms\u003d0\u0026html5_long_rebuffer_threshold_ms\u003d30000\u0026html5_manifestless_unplugged\u003dtrue\u0026html5_manifestless_vp9_otf\u003dtrue\u0026html5_max_buffer_health_for_downgrade_prop\u003d0.0\u0026html5_max_buffer_health_for_downgrade_secs\u003d0.0\u0026html5_max_byterate\u003d0\u0026html5_max_discontinuity_rewrite_count\u003d0\u0026html5_max_drift_per_track_secs\u003d0.0\u0026html5_max_drift_seconds\u003d0.0\u0026html5_max_headm_for_streaming_xhr\u003d0\u0026html5_max_live_dvr_window_plus_margin_secs\u003d46800.0\u0026html5_max_platform_audio_megabytes\u003d0.0\u0026html5_max_ps4_av1_vertical_resolution\u003d0\u0026html5_max_redirect_response_length\u003d8192\u0026html5_max_selectable_quality_ordinal\u003d0\u0026html5_max_vertical_resolution\u003d0\u0026html5_maximum_readahead_seconds\u003d0.0\u0026html5_media_fullscreen\u003dtrue\u0026html5_media_time_weight_prop\u003d0.0\u0026html5_mffa_ms_proxima_override\u003d0\u0026html5_micro_discontinuity_threshold_ms_in_buffer_timeline\u003d-1\u0026html5_min_failures_to_delay_retry\u003d3\u0026html5_min_media_bytes_factor_for_sabr_slice\u003d0.0\u0026html5_min_media_duration_for_append_prop\u003d0.0\u0026html5_min_media_duration_for_cabr_slice\u003d0.01\u0026html5_min_playback_advance_for_steady_state_secs\u003d0\u0026html5_min_quality_ordinal\u003d0\u0026html5_min_readbehind_cap_secs\u003d60\u0026html5_min_readbehind_secs\u003d0\u0026html5_min_seconds_between_format_selections\u003d0.0\u0026html5_min_selectable_quality_ordinal\u003d0\u0026html5_min_startup_buffered_media_duration_for_live_secs\u003d0.0\u0026html5_min_startup_buffered_media_duration_secs\u003d1.2\u0026html5_min_startup_duration_live_secs\u003d0.25\u0026html5_min_underrun_buffered_pre_steady_state_ms\u003d0\u0026html5_min_upgrade_health_secs\u003d0.0\u0026html5_minimum_readahead_seconds\u003d0.0\u0026html5_mock_content_binding_for_session_token\u003d\u0026html5_move_disable_airplay\u003dtrue\u0026html5_no_placeholder_rollbacks\u003dtrue\u0026html5_no_video_to_ad_on_preroll\u003dtrue\u0026html5_no_video_to_ad_on_preroll_reset\u003dtrue\u0026html5_non_onesie_attach_po_token\u003dtrue\u0026html5_normal_latency_mffa_ms\u003d0\u0026html5_not_register_disposables_when_core_listens\u003dtrue\u0026html5_num_of_webpo_retries\u003d2\u0026html5_oduc_transfer_logging\u003dtrue\u0026html5_offline_download_timeout_retry_limit\u003d4\u0026html5_offline_failure_retry_limit\u003d2\u0026html5_offline_playback_position_sync\u003dtrue\u0026html5_offline_prevent_redownload_downloaded_video\u003dtrue\u0026html5_onesie_check_timeout\u003dtrue\u0026html5_onesie_defer_content_loader_ms\u003d0\u0026html5_onesie_live_ttl_secs\u003d8\u0026html5_onesie_prewarm_interval_ms\u003d0\u0026html5_onesie_prewarm_max_lact_ms\u003d0\u0026html5_onesie_redirector_timeout_ms\u003d0\u0026html5_onesie_request_timeout_ms\u003d1000\u0026html5_override_micro_discontinuities_threshold_ms\u003d-1\u0026html5_override_oversend_fraction\u003d0.0\u0026html5_paced_poll_min_health_ms\u003d0\u0026html5_paced_poll_ms\u003d0\u0026html5_pause_on_nonforeground_platform_errors\u003dtrue\u0026html5_peak_shave\u003dtrue\u0026html5_perf_cap_override_sticky\u003dtrue\u0026html5_performance_cap_floor\u003d360\u0026html5_performance_impact_profiling_timer_ms\u003d0\u0026html5_perserve_av1_perf_cap\u003dtrue\u0026html5_platform_minimum_readahead_seconds\u003d0.0\u0026html5_platform_whitelisted_for_frame_accurate_seeks\u003dtrue\u0026html5_player_att_initial_delay_ms\u003d3000\u0026html5_player_att_retry_delay_ms\u003d1500\u0026html5_player_autonav_logging\u003dtrue\u0026html5_player_dynamic_bottom_gradient\u003dtrue\u0026html5_player_min_build_cl\u003d-1\u0026html5_player_preload_ad_fix\u003dtrue\u0026html5_post_interrupt_readahead\u003d20\u0026html5_prefer_hbr_vp9_over_av1\u003dtrue\u0026html5_prefer_server_bwe3\u003dtrue\u0026html5_preload_wait_time_secs\u003d0.0\u0026html5_probe_primary_delay_base_ms\u003d0\u0026html5_process_all_encrypted_events\u003dtrue\u0026html5_profiler_trace_enums\u003d[]\u0026html5_qoe_proto_mock_length\u003d0\u0026html5_query_sw_secure_crypto_for_android\u003dtrue\u0026html5_random_playback_cap\u003d0\u0026html5_rebase_video_to_ad_timeline\u003dtrue\u0026html5_record_ump_timing\u003dtrue\u0026html5_remove_command_triggered_companions\u003dtrue\u0026html5_remove_not_servable_check_killswitch\u003dtrue\u0026html5_rename_apbs\u003dtrue\u0026html5_report_fatal_drm_restricted_error_killswitch\u003dtrue\u0026html5_report_slow_ads_as_error\u003dtrue\u0026html5_repredict_interval_ms\u003d0\u0026html5_request_only_hdr_or_sdr_keys\u003dtrue\u0026html5_request_size_max_kb\u003d0\u0026html5_request_size_min_kb\u003d0\u0026html5_reseek_after_time_jump_cfl\u003dtrue\u0026html5_reseek_after_time_jump_delay_ms\u003d0\u0026html5_resource_bad_status_delay_scaling\u003d1.5\u0026html5_restrict_streaming_xhr_on_sqless_requests\u003dtrue\u0026html5_retry_downloads_for_expiration\u003dtrue\u0026html5_retry_quota_exceeded_via_seek\u003dtrue\u0026html5_sabr_force_max_network_interruption_duration_ms\u003d0\u0026html5_sabr_jiggle_cmt_ms\u003d1\u0026html5_sabr_report_partial_segment_estimated_duration\u003dtrue\u0026html5_sabr_request_limit_per_period\u003d20\u0026html5_sabr_seek_epsilon_ms\u003d0\u0026html5_sabr_timeout_penalty_factor\u003d0.0\u0026html5_safari_desktop_eme_min_version\u003d0\u0026html5_samsung_kant_limit_max_bitrate\u003d0\u0026html5_seek_jiggle_cmt_delay_ms\u003d8000\u0026html5_seek_new_elem_delay_ms\u003d12000\u0026html5_seek_new_elem_shorts_delay_ms\u003d2000\u0026html5_seek_new_media_element_shorts_reuse_cfl\u003dtrue\u0026html5_seek_new_media_element_shorts_reuse_delay_ms\u003d0\u0026html5_seek_new_media_source_shorts_reuse_cfl\u003dtrue\u0026html5_seek_new_media_source_shorts_reuse_delay_ms\u003d0\u0026html5_seek_set_cmt_delay_ms\u003d2000\u0026html5_seek_timeout_delay_ms\u003d20000\u0026html5_server_stitched_dai_decorated_url_retry_limit\u003d5\u0026html5_session_po_token_interval_time_ms\u003d900000\u0026html5_shorts_gapless_next_buffer_in_seconds\u003d0\u0026html5_show_drc_toggle\u003dtrue\u0026html5_skip_empty_po_token\u003dtrue\u0026html5_skip_slow_ad_delay_ms\u003d15000\u0026html5_slow_start_no_media_source_delay_ms\u003d0\u0026html5_slow_start_timeout_delay_ms\u003d20000\u0026html5_ssap_ad_longrebuffer_new_element_delay_ms\u003d0\u0026html5_ssap_fix_ad_completion_cue_range\u003dtrue\u0026html5_ssap_ignore_initial_seek_if_too_big\u003dtrue\u0026html5_ssap_ignore_non_video_only_child_timeline\u003dtrue\u0026html5_ssap_segment_end_media_threshold_ms\u003d200\u0026html5_ssap_set_format_info_for_all\u003dtrue\u0026html5_ssap_skip_seeking_offset_ms\u003d0\u0026html5_ssdai_disable_seek_to_skip\u003dtrue\u0026html5_ssdai_enable_new_seek_logic\u003dtrue\u0026html5_ssdai_failure_retry_limit\u003d0\u0026html5_ssdai_use_post_for_media\u003dtrue\u0026html5_stack_trace_limit\u003d0\u0026html5_stall_factor\u003d0.0\u0026html5_store_xhr_headers_readable\u003dtrue\u0026html5_streaming_fallback_byterate\u003d0\u0026html5_streaming_resilience\u003dtrue\u0026html5_streaming_xhr_time_based_consolidation_ms\u003d-1\u0026html5_subsegment_readahead_load_speed_check_interval\u003d0.5\u0026html5_subsegment_readahead_min_buffer_health_secs\u003d0.25\u0026html5_subsegment_readahead_min_buffer_health_secs_on_timeout\u003d0.1\u0026html5_subsegment_readahead_min_load_speed\u003d1.5\u0026html5_subsegment_readahead_seek_latency_fudge\u003d0.5\u0026html5_subsegment_readahead_target_buffer_health_secs\u003d0.5\u0026html5_subsegment_readahead_timeout_secs\u003d2.0\u0026html5_track_overshoot\u003dtrue\u0026html5_transfer_processing_logs_interval\u003d1000\u0026html5_ugc_live_audio_51\u003dtrue\u0026html5_ugc_vod_audio_51\u003dtrue\u0026html5_unplugged_enable_tvod_multi_audio\u003dtrue\u0026html5_unplugged_load_test_regions\u003d[]\u0026html5_unreported_seek_reseek_delay_ms\u003d0\u0026html5_update_time_on_seeked\u003dtrue\u0026html5_use_init_selected_audio\u003dtrue\u0026html5_use_jsonformatter_to_parse_player_response\u003dtrue\u0026html5_use_post_for_media\u003dtrue\u0026html5_use_ump\u003dtrue\u0026html5_use_ump_timing\u003dtrue\u0026html5_use_video_transition_endpoint_heartbeat\u003dtrue\u0026html5_video_tbd_min_kb\u003d0\u0026html5_viewport_undersend_maximum\u003d0.0\u0026html5_volume_slider_tooltip\u003dtrue\u0026html5_web_po_experiment_ids\u003d[]\u0026html5_web_po_request_key\u003d\u0026html5_web_po_send_onevent_ticks\u003dtrue\u0026html5_web_seek_to_scene_markers\u003d\u0026html5_webpo_idle_priority_job\u003dtrue\u0026html5_webpo_kaios_defer_timeout_ms\u003d0\u0026html5_woffle_resume\u003dtrue\u0026html5_workaround_delay_trigger\u003dtrue\u0026ignore_overlapping_cue_points_on_endemic_live_html5\u003dtrue\u0026il_attach_cache_limit\u003dtrue\u0026il_payload_scraping\u003d\u0026il_use_view_model_logging_context\u003dtrue\u0026initial_gel_batch_timeout\u003d2000\u0026injected_license_handler_error_code\u003d0\u0026injected_license_handler_license_status\u003d0\u0026ios_and_android_fresca_polling_delay_override\u003d0\u0026itdrm_always_generate_media_keys\u003dtrue\u0026itdrm_disable_external_key_rotation_system_ids\u003d[]\u0026itdrm_enable_revocation_reporting\u003dtrue\u0026itdrm_injected_license_service_error_code\u003d0\u0026itdrm_use_ugc_backend\u003dtrue\u0026itdrm_use_widevine_sdk_for_premium_content\u003dtrue\u0026itdrm_use_widevine_sdk_only_for_sampled_dod\u003dtrue\u0026itdrm_video_feature_default_unspecified\u003dtrue\u0026itdrm_widevine_hardened_vmp_mode\u003dlog\u0026json_condensed_response\u003dtrue\u0026kev_adb_pg\u003dtrue\u0026kevlar_command_handler_command_banlist\u003d[]\u0026kevlar_dropdown_fix\u003dtrue\u0026kevlar_gel_error_routing\u003dtrue\u0026kevlar_miniplayer_expand_top\u003dtrue\u0026kevlar_miniplayer_play_pause_on_scrim\u003dtrue\u0026kevlar_playback_associated_queue\u003dtrue\u0026launch_license_service_all_ott_videos_automatic_fail_open\u003dtrue\u0026live_chat_enable_controller_extraction\u003dtrue\u0026live_chat_enable_rta_manager\u003dtrue\u0026live_chunk_readahead\u003d3\u0026log_click_with_layer_from_element_in_command_handler\u003dtrue\u0026log_errors_through_nwl_on_retry\u003dtrue\u0026log_window_onerror_fraction\u003d0.1\u0026manifestless_post_live\u003dtrue\u0026manifestless_post_live_ufph\u003dtrue\u0026max_body_size_to_compress\u003d500000\u0026max_cdfe_quality_ordinal\u003d0\u0026max_prefetch_window_sec_for_livestream_optimization\u003d10\u0026max_resolution_for_white_noise\u003d360\u0026mdx_enable_privacy_disclosure_ui\u003dtrue\u0026mdx_load_cast_api_bootstrap_script\u003dtrue\u0026migrate_events_to_ts\u003dtrue\u0026migrate_remaining_web_ad_badges_to_innertube\u003dtrue\u0026min_prefetch_offset_sec_for_livestream_optimization\u003d20\u0026mta_drc_mutual_exclusion_removal\u003dtrue\u0026music_enable_shared_audio_tier_logic\u003dtrue\u0026music_web_woffle\u003dtrue\u0026mweb_c3_endscreen\u003dtrue\u0026mweb_deprecate_skip_ve_logging\u003dtrue\u0026mweb_enable_custom_control_shared\u003dtrue\u0026mweb_enable_skippables_on_jio_phone\u003dtrue\u0026mweb_native_control_in_faux_fullscreen_shared\u003dtrue\u0026mweb_shorts_comments_panel_id_change\u003dtrue\u0026net_pings_use_fetch\u003dtrue\u0026network_polling_interval\u003d30000\u0026networkless_logging\u003dtrue\u0026new_codecs_string_api_uses_legacy_style\u003dtrue\u0026new_csn_storage_design\u003dtrue\u0026no_client_ve_attach_unless_shown\u003dtrue\u0026nwl_send_from_memory_when_online\u003dtrue\u0026onesie_hot_config_attach_encrypted_user_id\u003dtrue\u0026override_drm_required_playback_policy_channels\u003d[]\u0026pageid_as_header_web\u003dtrue\u0026partial_rewind_buffer_seconds\u003d0\u0026player_ads_set_adformat_on_client\u003dtrue\u0026player_bootstrap_method\u003dtrue\u0026player_destroy_old_version\u003dtrue\u0026player_enable_playback_playlist_change\u003dtrue\u0026player_underlay_min_player_width\u003d768.0\u0026player_underlay_video_width_fraction\u003d0.6\u0026player_web_canary_stage\u003d0\u0026playready_first_play_expiration\u003d-1\u0026polymer_bad_build_labels\u003dtrue\u0026polymer_verifiy_app_state\u003dtrue\u0026populate_head_minus_in_watch_server\u003dtrue\u0026preskip_button_style_ads_backend\u003d\u0026proxima_auto_threshold_max_network_interruption_duration_ms\u003d0\u0026proxima_auto_threshold_min_bandwidth_estimate_bytes_per_sec\u003d0\u0026qoe_nwl_downloads\u003dtrue\u0026qoe_send_and_write\u003dtrue\u0026read_data_from_web_component_wrapper\u003dtrue\u0026reject_hidden_live_formats\u003dtrue\u0026reject_live_vp9_mq_clear_with_no_abr_ladder\u003dtrue\u0026remove_masthead_channel_banner_on_refresh\u003dtrue\u0026replace_client_url_parsing_with_server_signal\u003dtrue\u0026replace_closure_window_with_updated_ytwindow_in_studio\u003dtrue\u0026replace_playability_retriever_in_watch\u003dtrue\u0026sabr_enable_host_fallback\u003dtrue\u0026scheduler_use_raf_by_default\u003dtrue\u0026self_podding_header_string_template\u003dself_podding_interstitial_message\u0026self_podding_highlight_non_default_button\u003dtrue\u0026self_podding_midroll_choice_string_template\u003dself_podding_midroll_choice\u0026send_config_hash_timer\u003d0\u0026serve_adaptive_fmts_for_live_streams\u003dtrue\u0026set_mock_id_as_expected_content_binding\u003d\u0026shared_enable_sink_wrapping\u003dtrue\u0026shell_load_gcf\u003dtrue\u0026short_start_time_prefer_publish_in_watch_log\u003dtrue\u0026shorten_initial_gel_batch_timeout\u003dtrue\u0026shorts_mode_to_player_api\u003dtrue\u0026show_preskip_progress_bar_for_skippable_ads\u003dtrue\u0026simply_embedded_enable_botguard\u003dtrue\u0026skip_inline_muted_license_service_check\u003dtrue\u0026skip_invalid_ytcsi_ticks\u003dtrue\u0026skip_setting_info_in_csi_data_object\u003dtrue\u0026slow_compressions_before_abandon_count\u003d4\u0026smarter_ve_dedupping\u003dtrue\u0026speedmaster_cancellation_movement_dp\u003d10\u0026speedmaster_playback_rate\u003d2.0\u0026speedmaster_touch_activation_ms\u003d500\u0026streaming_data_emergency_itag_blacklist\u003d[]\u0026substitute_ad_cpn_macro_in_ssdai\u003dtrue\u0026suppress_error_204_logging\u003dtrue\u0026swatcheroo_pbs_max_delay_ms\u003d3000\u0026threshold_for_original_audio_track_in_ulp\u003d0.0\u0026transport_use_scheduler\u003dtrue\u0026trigger_impression_pings_on_view_search_desktop\u003dtrue\u0026tv_pacf_logging_sample_rate\u003d0.01\u0026tvhtml5_unplugged_preload_cache_size\u003d5\u0026unplugged_tvhtml5_video_preload_on_focus_delay_ms\u003d0\u0026update_chrome_api_monitoring_allowed_features\u003dtrue\u0026use_accessibility_data_on_desktop_player_button\u003dtrue\u0026use_color_palettes_modern_collections_v2\u003dtrue\u0026use_core_sm\u003dtrue\u0026use_csi_stp_handler\u003dtrue\u0026use_event_time_ms_header\u003dtrue\u0026use_fifo_for_networkless\u003dtrue\u0026use_infogel_early_logging\u003dtrue\u0026use_inlined_player_rpc\u003dtrue\u0026use_new_in_memory_storage\u003dtrue\u0026use_player_abuse_bg_library\u003dtrue\u0026use_request_time_ms_header\u003dtrue\u0026use_session_based_sampling\u003dtrue\u0026use_simplified_remove_webm_rules\u003dtrue\u0026use_ts_visibilitylogger\u003dtrue\u0026use_video_playback_premium_signal\u003dtrue\u0026variable_buffer_timeout_ms\u003d0\u0026vp9_drm_live\u003dtrue\u0026vss_final_ping_send_and_write\u003dtrue\u0026vss_playback_use_send_and_write\u003dtrue\u0026web_always_show_scrubber\u003dtrue\u0026web_api_url\u003dtrue\u0026web_cairo_modern_miniplayer\u003dtrue\u0026web_cairo_modern_miniplayer_infobar\u003dtrue\u0026web_cinematic_watch_settings\u003dtrue\u0026web_client_version_override\u003d\u0026web_collect_offline_state\u003dtrue\u0026web_csi_action_sampling_enabled\u003dtrue\u0026web_dedupe_ve_grafting\u003dtrue\u0026web_disable_channels_chapter_entrypoint\u003dtrue\u0026web_enable_ab_em_rsp\u003dtrue\u0026web_enable_ab_rsp_cl\u003dtrue\u0026web_enable_abd_ref\u003dtrue\u0026web_enable_caption_language_preference_stickiness\u003dtrue\u0026web_enable_course_icon_update\u003dtrue\u0026web_enable_error_204\u003dtrue\u0026web_fix_fine_scrubbing_false_play\u003dtrue\u0026web_foreground_heartbeat_interval_ms\u003d28000\u0026web_fullscreen_shorts\u003dtrue\u0026web_gcf_hashes_innertube\u003dtrue\u0026web_gel_debounce_ms\u003d10000\u0026web_gel_timeout_cap\u003dtrue\u0026web_heat_map_v2\u003dtrue\u0026web_logging_max_batch\u003d100\u0026web_masthead_visited_channel_color_fix\u003dtrue\u0026web_modern_ads\u003dtrue\u0026web_modern_buttons_bl_survey\u003dtrue\u0026web_modern_subscribe_style\u003dfilled\u0026web_one_platform_error_handling\u003dtrue\u0026web_onesie_omit_api_key\u003dtrue\u0026web_op_signal_type_banlist\u003d[]\u0026web_playback_associated_log_ctt\u003dtrue\u0026web_playback_associated_ve\u003dtrue\u0026web_player_add_ve_conversion_logging_to_outbound_links\u003dtrue\u0026web_player_api_logging_fraction\u003d0.01\u0026web_player_audio_playback_from_audio_config\u003dtrue\u0026web_player_autonav_empty_suggestions_fix\u003dtrue\u0026web_player_autonav_next_button_renderer\u003dtrue\u0026web_player_autonav_toggle_always_listen\u003dtrue\u0026web_player_disable_inline_scrubbing\u003dtrue\u0026web_player_enable_early_warning_snackbar\u003dtrue\u0026web_player_enable_featured_product_banner_exclusives_on_desktop\u003dtrue\u0026web_player_enable_featured_product_banner_price_deals_on_desktop\u003dtrue\u0026web_player_enable_featured_product_banner_promotion_text_on_desktop\u003dtrue\u0026web_player_enable_info_button_in_banner_on_desktop\u003dtrue\u0026web_player_enable_open_menu_item_from_command\u003dtrue\u0026web_player_enable_overflow_button_in_banner_on_desktop\u003dtrue\u0026web_player_innertube_playlist_update\u003dtrue\u0026web_player_ipp_canary_type_for_logging\u003d\u0026web_player_log_click_before_generating_ve_conversion_params\u003dtrue\u0026web_player_music_visualizer_treatment\u003dfake\u0026web_player_offline_playlist_auto_refresh\u003dtrue\u0026web_player_seek_chapters_by_shortcut\u003dtrue\u0026web_player_sentinel_is_uniplayer\u003dtrue\u0026web_player_shorts_audio_pivot_event_label\u003dtrue\u0026web_player_should_honor_include_asr_setting\u003dtrue\u0026web_player_show_music_in_this_video_graphic\u003dvideo_thumbnail\u0026web_player_small_hbp_settings_menu\u003dtrue\u0026web_player_spacebar_control_bugfix\u003dtrue\u0026web_player_split_event_bus\u003dtrue\u0026web_player_ss_dai_ad_fetching_timeout_ms\u003d15000\u0026web_player_ss_media_time_offset\u003dtrue\u0026web_player_topify_subtitles_for_shorts\u003dtrue\u0026web_player_transfer_timeout_threshold_ms\u003d10800000\u0026web_player_use_cinematic_label_2\u003dtrue\u0026web_player_use_heartbeat_poll_delay_ms\u003dtrue\u0026web_player_use_new_api_for_quality_pullback\u003dtrue\u0026web_player_ve_conversion_fixes_for_channel_info\u003dtrue\u0026web_prefetch_preload_video\u003dtrue\u0026web_resizable_advertiser_banner_on_masthead_safari_fix\u003dtrue\u0026web_rounded_thumbnails\u003dtrue\u0026web_seek_to_scene_threshold_millis\u003d0\u0026web_settings_menu_surface_custom_playback\u003dtrue\u0026web_settings_use_input_slider\u003dtrue\u0026web_yt_config_context\u003dtrue\u0026web_yt_net_omit_api_key\u003dtrue\u0026webfe_disable_ab_em_plb\u003dtrue\u0026wil_icon_max_concurrent_fetches\u003d9999\u0026wiz_diff_overwritable\u003dtrue\u0026wiz_memoize_stamper_items\u003dtrue\u0026wiz_prevent_watched_double_logging\u003dtrue\u0026wiz_use_generic_logging_infra\u003dtrue\u0026woffle_clean_up_after_entity_migration\u003dtrue\u0026woffle_enable_download_status\u003dtrue\u0026woffle_playlist_optimization\u003dtrue\u0026woffle_used_state_report\u003dtrue\u0026ytidb_clear_embedded_player\u003dtrue\u0026ytidb_remake_db_retries\u003d3\u0026ytidb_reopen_db_retries\u003d3\u0026ytidb_transaction_ended_event_rate_limit\u003d0.02",
+                    "startMuted": false,
+                    "mobileIphoneSupportsInlinePlayback": true,
+                    "isMobileDevice": false,
+                    "cspNonce": "m9I9AzTucf3AgIFnhDP8yQ",
+                    "canaryState": "none",
+                    "enableCsiLogging": true,
+                    "loaderUrl": "https://cdn.embedly.com/",
+                    "disableAutonav": false,
+                    "authorizedUserIndex": 0,
+                    "isEmbed": true,
+                    "widgetReferrer": "https://www.fitx120.com/",
+                    "disableCastApi": false,
+                    "serializedEmbedConfig": "{}",
+                    "disableMdxCast": false,
+                    "datasyncId": "103658036229162169261||",
+                    "embedsIframeOriginParam": "https://cdn.embedly.com",
+                    "canaryStage": "",
+                    "houseBrandUserStatus": "not_present"
+                }
+            },
+            "XSRF_FIELD_NAME": "session_token",
+            "XSRF_TOKEN": "QUFFLUhqbnJqMFIzWWlQQ09UdmxsQ1RsUzU0V0cxYUFlUXxBQ3Jtc0tsMl8zQ3Y0YWNaNHNibkxuX3RLM0tUM2REX3NuOVZpZ0xmaUVKeW9sLUlhZ1F3RkRhazhSd2RLRDZKQ0stNm9vZ1lwZ1VYcnM4aVB2amo5OVpYVkhQcGtmRlpKUU9vQTVmVHd0NGlqd0RJbWxKSTc5MA\u003d\u003d",
+            "SERVER_VERSION": "prod",
+            "DATASYNC_ID": "103658036229162169261||",
+            "SERIALIZED_CLIENT_CONFIG_DATA": "CJyhh7wGEOW5sQUQ0-GvBRCUu84cEJnS_xIQxNixBRCazrEFEPyyzhwQmZixBRDRlM4cEIHWsQUQwLfOHBCAvc4cEMHNsQUQpsDOHBCZjbEFEOvo_hIQvbauBRDI2LEFELfq_hIQndCwBRDJ968FEOeazhwQ5s-xBRCuj_8SEPirsQUQiOOvBRComrAFEMnmsAUQksuxBRCDw7EFELfvrwUQ9quwBRDftM4cEIvUsQUQ7bmxBRDZqs4cEMzfrgUQ07nOHBCvws4cEL2ZsAUQq57OHBCKobEFEIzQsQUQj8OxBRCSuM4cEMHCzhwQotSxBRCO17EFELekzhwQvoqwBRCFp7EFEIO9zhwQlP6wBRDG2LEFEMrYsQUQ-rjOHBCuwc4cEMK3zhwQ8ZywBRDerbEFEOrDrwUQytSxBRDBq84cEKKjzhwQiIewBRDnqM4cEI7QsQUQh8OxBRDevM4cEIHDsQUQppOxBRDQjbAFEI3UsQUQoJrOHCocQ0FNU0R4VU0tWnEtRE9IZGhRcWhfd1FkQnc9PQ%3D%3D",
+            "ROOT_VE_TYPE": 16623,
+            "CLIENT_PROTOCOL": "h2",
+            "CLIENT_TRANSPORT": "tcp",
+            "TIME_CREATED_MS": 1736560796156,
+            "LOGIN_INFO": "AFmmF2swRAIgIjx90UPL_J_4VKf3-kfuVOLm4GNfDfjOHOO_SW9luYACIHCqQ9GNtQJkID-zw7qkR91r990QM_PA2sdxXfTIpxwV:QUQ3MjNmd3BVNTFJbndJbkR1VDR2VGtlc2RydVNjVzlqeEZKSGNhcWNaMVhJSVhHbDVMUzVVbWliaGJYQ1g4YkVtNnR5Nl9GR1BlbTl1QkJ3bUpxcS1LVUJkQTd1WU5zMmYzdG52bGFOQW1ILUN3NFBoTXBhSUV5Vk9LcHBpNXJlV2k4bll3VmpSbFRUUlFMZHhtNUxBTUtENV9CZ3RmVXFR",
+            "VALID_SESSION_TEMPDATA_DOMAINS": ["youtu.be", "youtube.com", "www.youtube.com", "web-green-qa.youtube.com", "web-release-qa.youtube.com", "web-integration-qa.youtube.com", "m.youtube.com", "mweb-green-qa.youtube.com", "mweb-release-qa.youtube.com", "mweb-integration-qa.youtube.com", "studio.youtube.com", "studio-green-qa.youtube.com", "studio-integration-qa.youtube.com"],
+            "LOG_STICKINESS": false,
+            "USER_SESSION_ID": "103658036229162169261",
+            "CLIENT_EXPERIMENT_EVENTS": ["GENERIC_CLIENT_EXPERIMENT_EVENT_TYPE_EMC3DS_INELIGIBLE"],
+            "IDENTITY_MEMENTO": {
+                "visitor_data": "CgtiUkZkXzd0UldaQSicoYe8BjIKCgJJThIEGgAgYw%3D%3D"
+            },
+            "ENABLE_JS_API": true,
+            "PLAYER_VARS": {
+                "embedded_player_response": "{\"responseContext\":{\"serviceTrackingParams\":[{\"service\":\"CSI\",\"params\":[{\"key\":\"c\",\"value\":\"WEB_EMBEDDED_PLAYER\"},{\"key\":\"cver\",\"value\":\"1.20250107.01.00\"},{\"key\":\"yt_li\",\"value\":\"1\"},{\"key\":\"GetEmbeddedPlayer_rid\",\"value\":\"0x633211e55ce8357c\"}]},{\"service\":\"GFEEDBACK\",\"params\":[{\"key\":\"logged_in\",\"value\":\"1\"},{\"key\":\"e\",\"value\":\"23804281,24004644,24077241,24181174,24241378,24439361,24548629,24552800,24566687,51010235,51017346,51020570,51025415,51037346,51037351,51043775,51050361,51053689,51063643,51098299,51101170,51111738,51115184,51124104,51125020,51145218,51151423,51152050,51157411,51160339,51176511,51178310,51178337,51178342,51178351,51183909,51204329,51213887,51217504,51222382,51222973,51227037,51227776,51228850,51230478,51236019,51237842,51239093,51241028,51242448,51248734,51255676,51256084,51257939,51260454,51274583,51275785,51276557,51276565,51281227,51285717,51287196,51290404,51292055,51294322,51296439,51298020,51299237,51299710,51299724,51301688,51303667,51303669,51303789,51304155,51304558,51305839,51306545,51308100,51308710,51310742,51311029,51311036,51313109,51313765,51313767,51313802,51316747,51318845,51321689,51322669,51322943,51326932,51327138,51327169,51327184,51327613,51330194,51331485,51331500,51331516,51331531,51331538,51331545,51331554,51331559,51332802,51333541,51333879,51335392,51335594,51335646,51335928,51337186,51337273,51340613,51340662,51341214,51341228,51341975,51342857,51343368,51343796,51343821,51345629,51346046,51346797,51346812,51346827,51346836,51346853,51346876,51346883,51346902,51347325,51348672,51349880,51351446,51353231,51353393,51353453,51353498,51354057,51354114,51354507,51354567,51355266,51355273,51355289,51355307,51355314,51355335,51355344,51355516,51355679,51357475,51357477,51359167,51360104,51360121,51360132,51360210,51360219,51361727,51361830,51362073,51362455,51362643,51362674,51362857,51363727,51363734,51363747,51363754,51363759,51363774,51364289,51365256,51365459,51365987,51366214,51366423,51366864,51367489,51367993,51369559,51370273,51370737,51370986,51371003,51371008,51371521,51374438,51375027,51375168,51375719,51376330,51376394,51376872,51380370,51380389,51380400,51380755,51380766,51380779,51380788,51380799,51380810,51380821,51380894,51381974,51384307\"}]},{\"service\":\"GUIDED_HELP\",\"params\":[{\"key\":\"logged_in\",\"value\":\"1\"}]},{\"service\":\"ECATCHER\",\"params\":[{\"key\":\"client.version\",\"value\":\"20250107\"},{\"key\":\"client.name\",\"value\":\"WEB_EMBEDDED_PLAYER\"}]}]},\"embedPreview\":{\"thumbnailPreviewRenderer\":{\"title\":{\"runs\":[{\"text\":\"Website Video\"}]},\"defaultThumbnail\":{\"thumbnails\":[{\"url\":\"https://i.ytimg.com/vi/vOJ_3WuGrzU/default.jpg?sqp\u003d-oaymwEkCHgQWvKriqkDGvABAfgB_gmAAtAFigIMCAAQARhyIEsoJjAP\\u0026rs\u003dAOn4CLBjQ3sABYRMwul6-39U2isnOlvjjQ\",\"width\":120,\"height\":90},{\"url\":\"https://i.ytimg.com/vi/vOJ_3WuGrzU/hqdefault.jpg?sqp\u003d-oaymwE1CKgBEF5IVfKriqkDKAgBFQAAiEIYAXABwAEG8AEB-AH-CYAC0AWKAgwIABABGHIgSygmMA8\u003d\\u0026rs\u003dAOn4CLCoKJSPS-iahKmDG35MnTH9hlZSfQ\",\"width\":168,\"height\":94},{\"url\":\"https://i.ytimg.com/vi/vOJ_3WuGrzU/hqdefault.jpg?sqp\u003d-oaymwE1CMQBEG5IVfKriqkDKAgBFQAAiEIYAXABwAEG8AEB-AH-CYAC0AWKAgwIABABGHIgSygmMA8\u003d\\u0026rs\u003dAOn4CLBbm2MCJXiB6ZVRLaB7um2u07E_DA\",\"width\":196,\"height\":110},{\"url\":\"https://i.ytimg.com/vi/vOJ_3WuGrzU/hqdefault.jpg?sqp\u003d-oaymwE2CPYBEIoBSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gmAAtAFigIMCAAQARhyIEsoJjAP\\u0026rs\u003dAOn4CLAXuHcMfRqqd7J3QNrw39z1JDEnow\",\"width\":246,\"height\":138},{\"url\":\"https://i.ytimg.com/vi/vOJ_3WuGrzU/mqdefault.jpg?sqp\u003d-oaymwEmCMACELQB8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGHIgSygmMA8\u003d\\u0026rs\u003dAOn4CLBYJErFkyGiS5Lq1sRpdG-7705Bsw\",\"width\":320,\"height\":180},{\"url\":\"https://i.ytimg.com/vi/vOJ_3WuGrzU/hqdefault.jpg?sqp\u003d-oaymwE2CNACELwBSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gmAAtAFigIMCAAQARhyIEsoJjAP\\u0026rs\u003dAOn4CLBd0iveBGB4XTGWtPWNTT4bg3jZoA\",\"width\":336,\"height\":188},{\"url\":\"https://i.ytimg.com/vi/vOJ_3WuGrzU/hqdefault.jpg?sqp\u003d-oaymwEmCOADEOgC8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGHIgSygmMA8\u003d\\u0026rs\u003dAOn4CLALpRWhEIJwZcO_xLN2wIHGSzjpnQ\",\"width\":480,\"height\":360},{\"url\":\"https://i.ytimg.com/vi/vOJ_3WuGrzU/sddefault.jpg?sqp\u003d-oaymwEmCIAFEOAD8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGHIgSygmMA8\u003d\\u0026rs\u003dAOn4CLAFM_I_EVmtITm50PUa_f-HcIq79Q\",\"width\":640,\"height\":480},{\"url\":\"https://i.ytimg.com/vi/vOJ_3WuGrzU/maxresdefault.jpg?sqp\u003d-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGHIgSygmMA8\u003d\\u0026rs\u003dAOn4CLA9U4zAvH0pC7wt6r_VUMM7wkpVcw\",\"width\":1920,\"height\":1080}]},\"playButton\":{\"buttonRenderer\":{\"style\":\"STYLE_DEFAULT\",\"size\":\"SIZE_DEFAULT\",\"isDisabled\":false,\"navigationEndpoint\":{\"clickTrackingParams\":\"CAcQ8FsiEwjNiIuLyeyKAxU0TJ0JHfqmLD0\u003d\",\"watchEndpoint\":{\"videoId\":\"vOJ_3WuGrzU\"}},\"accessibility\":{\"label\":\"Play Website Video\"},\"trackingParams\":\"CAcQ8FsiEwjNiIuLyeyKAxU0TJ0JHfqmLD0\u003d\"}},\"videoDetails\":{\"embeddedPlayerOverlayVideoDetailsRenderer\":{\"channelThumbnail\":{\"thumbnails\":[{\"url\":\"https://yt3.ggpht.com/ytc/AIdro_nSnWU8rI8oOuM8Py--wHLH_sv3S7qQUcHskObRV67eGw\u003ds68-c-k-c0x00ffffff-no-rj\",\"width\":68,\"height\":68}]},\"collapsedRenderer\":{\"embeddedPlayerOverlayVideoDetailsCollapsedRenderer\":{\"title\":{\"runs\":[{\"text\":\"Website Video\",\"navigationEndpoint\":{\"clickTrackingParams\":\"CAYQ46ICIhMIzYiLi8nsigMVNEydCR36piw9\",\"urlEndpoint\":{\"url\":\"http://www.youtube.com/watch?v\u003dvOJ_3WuGrzU\"}}}]},\"subtitle\":{\"runs\":[{\"text\":\"409 views\"}]},\"trackingParams\":\"CAYQ46ICIhMIzYiLi8nsigMVNEydCR36piw9\"}},\"expandedRenderer\":{\"embeddedPlayerOverlayVideoDetailsExpandedRenderer\":{\"title\":{\"runs\":[{\"text\":\"Tharun Kumar\"}]},\"subscribeButton\":{\"subscribeButtonRenderer\":{\"buttonText\":{\"runs\":[{\"text\":\"Subscribed\"}]},\"subscribed\":true,\"enabled\":true,\"type\":\"FREE\",\"channelId\":\"UCjvd2JmIWGsEWPmLifUS4PA\",\"showPreferences\":false,\"subscribedButtonText\":{\"runs\":[{\"text\":\"Subscribed\"}]},\"unsubscribedButtonText\":{\"runs\":[{\"text\":\"Subscribe\"}]},\"trackingParams\":\"CAQQmysiEwjNiIuLyeyKAxU0TJ0JHfqmLD0yCWl2LWVtYmVkcw\u003d\u003d\",\"unsubscribeButtonText\":{\"runs\":[{\"text\":\"Unsubscribe\"}]},\"serviceEndpoints\":[{\"clickTrackingParams\":\"CAQQmysiEwjNiIuLyeyKAxU0TJ0JHfqmLD0yCWl2LWVtYmVkcw\u003d\u003d\",\"subscribeEndpoint\":{\"channelIds\":[\"UCjvd2JmIWGsEWPmLifUS4PA\"],\"params\":\"EgIIBxgA\"}},{\"clickTrackingParams\":\"CAQQmysiEwjNiIuLyeyKAxU0TJ0JHfqmLD0yCWl2LWVtYmVkcw\u003d\u003d\",\"unsubscribeEndpoint\":{\"channelIds\":[\"UCjvd2JmIWGsEWPmLifUS4PA\"],\"params\":\"CgIIBxgA\"}}],\"notificationPreferenceToggleButton\":{\"toggleButtonRenderer\":{\"isToggled\":false,\"isDisabled\":false,\"defaultIcon\":{\"iconType\":\"CHANNEL_NOTIFICATION_PREFERENCE_OFF\"},\"defaultServiceEndpoint\":{\"clickTrackingParams\":\"CAUQmE0iEwjNiIuLyeyKAxU0TJ0JHfqmLD0yHFBSRUZFUkVOQ0VfQUxMX05PVElGSUNBVElPTlM\u003d\",\"modifyChannelNotificationPreferenceEndpoint\":{\"params\":\"ChhVQ2p2ZDJKbUlXR3NFV1BtTGlmVVM0UEESAggCGAE%3D\"}},\"toggledIcon\":{\"iconType\":\"CHANNEL_NOTIFICATION_PREFERENCE_ON\"},\"toggledServiceEndpoint\":{\"clickTrackingParams\":\"CAUQmE0iEwjNiIuLyeyKAxU0TJ0JHfqmLD0yElBSRUZFUkVOQ0VfREVGQVVMVA\u003d\u003d\",\"modifyChannelNotificationPreferenceEndpoint\":{\"params\":\"ChhVQ2p2ZDJKbUlXR3NFV1BtTGlmVVM0UEESAggBGAE%3D\"}},\"trackingParams\":\"CAUQmE0iEwjNiIuLyeyKAxU0TJ0JHfqmLD0\u003d\",\"defaultTooltip\":\"Get notified about every new video\",\"toggledTooltip\":\"Stop getting notified about every new video\"}}}},\"subtitle\":{\"runs\":[{\"text\":\"737K subscribers\"}]},\"trackingParams\":\"CAMQ5KICIhMIzYiLi8nsigMVNEydCR36piw9\"}},\"channelThumbnailEndpoint\":{\"clickTrackingParams\":\"CAAQru4BIhMIzYiLi8nsigMVNEydCR36piw9\",\"channelThumbnailEndpoint\":{\"urlEndpoint\":{\"clickTrackingParams\":\"CAAQru4BIhMIzYiLi8nsigMVNEydCR36piw9\",\"urlEndpoint\":{\"url\":\"/channel/UCjvd2JmIWGsEWPmLifUS4PA\"}}}}}},\"shareButton\":{\"buttonRenderer\":{\"style\":\"STYLE_OPACITY\",\"size\":\"SIZE_DEFAULT\",\"isDisabled\":false,\"text\":{\"runs\":[{\"text\":\"Share\"}]},\"icon\":{\"iconType\":\"SHARE_ARROW\"},\"navigationEndpoint\":{\"clickTrackingParams\":\"CAIQ-N8BIhMIzYiLi8nsigMVNEydCR36piw9\",\"shareVideoEndpoint\":{\"videoId\":\"vOJ_3WuGrzU\",\"videoShareUrl\":\"https://youtu.be/vOJ_3WuGrzU\",\"videoTitle\":\"Website Video\"}},\"trackingParams\":\"CAIQ-N8BIhMIzYiLi8nsigMVNEydCR36piw9\"}},\"addToWatchLaterButton\":{\"buttonRenderer\":{\"style\":\"STYLE_OPACITY\",\"size\":\"SIZE_DEFAULT\",\"isDisabled\":false,\"text\":{\"runs\":[{\"text\":\"Watch later\"}]},\"serviceEndpoint\":{\"clickTrackingParams\":\"CAEQ-d8BIhMIzYiLi8nsigMVNEydCR36piw9\",\"playlistEditEndpoint\":{\"playlistId\":\"WL\",\"actions\":[{\"addedVideoId\":\"vOJ_3WuGrzU\",\"action\":\"ACTION_ADD_VIDEO\"}]}},\"icon\":{\"iconType\":\"ADD_TO_WATCH_LATER\"},\"trackingParams\":\"CAEQ-d8BIhMIzYiLi8nsigMVNEydCR36piw9\"}},\"videoDurationSeconds\":\"273\",\"webPlayerActionsPorting\":{\"getSharePanelCommand\":{\"clickTrackingParams\":\"CAAQru4BIhMIzYiLi8nsigMVNEydCR36piw9\",\"webPlayerShareEntityServiceEndpoint\":{\"serializedShareEntity\":\"Cgt2T0pfM1d1R3J6VQ%3D%3D\"}},\"subscribeCommand\":{\"clickTrackingParams\":\"CAAQru4BIhMIzYiLi8nsigMVNEydCR36piw9\",\"subscribeEndpoint\":{\"channelIds\":[\"UCjvd2JmIWGsEWPmLifUS4PA\"],\"params\":\"EgIIBxgA\"}},\"unsubscribeCommand\":{\"clickTrackingParams\":\"CAAQru4BIhMIzYiLi8nsigMVNEydCR36piw9\",\"unsubscribeEndpoint\":{\"channelIds\":[\"UCjvd2JmIWGsEWPmLifUS4PA\"],\"params\":\"CgIIBxgA\"}},\"addToWatchLaterCommand\":{\"clickTrackingParams\":\"CAAQru4BIhMIzYiLi8nsigMVNEydCR36piw9\",\"playlistEditEndpoint\":{\"playlistId\":\"WL\",\"actions\":[{\"addedVideoId\":\"vOJ_3WuGrzU\",\"action\":\"ACTION_ADD_VIDEO\"}]}},\"removeFromWatchLaterCommand\":{\"clickTrackingParams\":\"CAAQru4BIhMIzYiLi8nsigMVNEydCR36piw9\",\"playlistEditEndpoint\":{\"playlistId\":\"WL\",\"actions\":[{\"action\":\"ACTION_REMOVE_VIDEO_BY_VIDEO_ID\",\"removedVideoId\":\"vOJ_3WuGrzU\"}]}}}}},\"trackingParams\":\"CAAQru4BIhMIzYiLi8nsigMVNEydCR36piw9\",\"permissions\":{\"allowImaMonetization\":false,\"allowPfpUnbranded\":false},\"attestation\":{\"playerAttestationRenderer\":{\"challenge\":\"a\u003d6\\u0026a2\u003d1\\u0026b\u003d8cubyaYA7z7l24Ko8amuT99wJDk\\u0026c\u003d1736560796\\u0026d\u003d56\\u0026e\u003dvOJ_3WuGrzU\\u0026c1a\u003d1\\u0026c6a\u003d1\\u0026c6b\u003d1\\u0026hh\u003d2LovJlTt0YaezR7Si6WIM2eZ8bI26QJCukYhEXmTdF4\",\"botguardData\":{\"program\":\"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\u003d\u003d\",\"interpreterSafeUrl\":{\"privateDoNotAccessOrElseTrustedResourceUrlWrappedValue\":\"//www.google.com/js/th/8p-ZUt2O_r6IumY5TzUY2RZ4QvEtVfvf_MYYDjqPK3M.js\"},\"serverEnvironment\":1}}},\"videoFlags\":{\"playableInEmbed\":true,\"isCrawlable\":false,\"userDisplayName\":\"Dhanush 2311\",\"userDisplayImage\":\"https://yt3.ggpht.com/yti/ANjgQV9BxfFO_whR4rTIxnVeiDse5tjI8Zlj5cpcmtpmwIC-p8A\u003ds88\"},\"previewPlayabilityStatus\":{\"status\":\"OK\",\"playableInEmbed\":true,\"contextParams\":\"Q0FFU0FnZ0E\u003d\"},\"embeddedPlayerMode\":\"EMBEDDED_PLAYER_MODE_DEFAULT\",\"embeddedPlayerConfig\":{\"embeddedPlayerMode\":\"EMBEDDED_PLAYER_MODE_DEFAULT\",\"embeddedPlayerFlags\":{}}}",
+                "widget_referrer": "https://www.fitx120.com/",
+                "video_id": "vOJ_3WuGrzU",
+                "origin": "https://cdn.embedly.com",
+                "user_display_name": "Dhanush 2311",
+                "user_display_image": "https://yt3.ggpht.com/yti/ANjgQV9BxfFO_whR4rTIxnVeiDse5tjI8Zlj5cpcmtpmwIC-p8A\u003ds88",
+                "user_display_email": "sddhanushdp@gmail.com"
+            },
+            "POST_MESSAGE_ORIGIN": "https://cdn.embedly.com",
+            "VIDEO_ID": "vOJ_3WuGrzU",
+            "WIDGET_ID": 1,
+            "DOMAIN_ADMIN_STATE": ""
+        });
+        window.ytcfg.obfuscatedData_ = [];
+    </script>
+    <script nonce="m9I9AzTucf3AgIFnhDP8yQ">
+        window.yterr = window.yterr || true;
+        window.unhandledErrorMessages = {};
+        window.onerror = function(msg, url, line, opt_columnNumber, opt_error) {
+            var err;
+            if (opt_error) err = opt_error;
+            else {
+                err = new Error;
+                err.message = msg;
+                err.fileName = url;
+                err.lineNumber = line;
+                if (!isNaN(opt_columnNumber)) err["columnNumber"] = opt_columnNumber
+            }
+            var message = String(err.message);
+            if (!err.message || message in window.unhandledErrorMessages) return;
+            window.unhandledErrorMessages[message] = true;
+            var img = new Image;
+            window.emergencyTimeoutImg = img;
+            img.onload = img.onerror = function() {
+                delete window.emergencyTimeoutImg
+            };
+            var values = {
+                "client.name": ytcfg.get("INNERTUBE_CONTEXT_CLIENT_NAME"),
+                "client.version": ytcfg.get("INNERTUBE_CONTEXT_CLIENT_VERSION"),
+                "msg": message,
+                "type": "UnhandledWindow" + err.name,
+                "file": err.fileName,
+                "line": err.lineNumber,
+                "stack": (err.stack || "").substr(0, 500)
+            };
+            var parts = [ytcfg.get("EMERGENCY_BASE_URL", "/error_204?t=jserror&level=ERROR")];
+            var key;
+            for (key in values) {
+                var value = values[key];
+                if (value) parts.push(key + "=" + encodeURIComponent(value))
+            }
+            img.src = parts.join("&")
+        };
+    </script>
+    <script nonce="m9I9AzTucf3AgIFnhDP8yQ">
+        var yterr = yterr || true;
+    </script>
+    <link rel="preload" href="/s/player/3ede36f2/player_ias.vflset/en_US/embed.js" name="player/embed" as="script" nonce="m9I9AzTucf3AgIFnhDP8yQ">
+    <link rel="preconnect" href="https://i.ytimg.com">
+    <script data-id="_gd" nonce="m9I9AzTucf3AgIFnhDP8yQ">
+        window.WIZ_global_data = {
+            "MUE6Ne": "youtube_web",
+            "MuJWjd": false,
+            "UUFaWc": "%.@.null,1000,2]",
+            "cfb2h": "youtube.web-front-end-critical_20250108.09_p0",
+            "fPDxwd": [],
+            "iCzhFc": false,
+            "nQyAE": {},
+            "oxN3nb": {
+                "1": false,
+                "0": false,
+                "610401301": false,
+                "899588437": false,
+                "188588736": true,
+                "651175828": false,
+                "653718497": false,
+                "660014094": false
+            },
+            "u4g7r": "%.@.null,1000,2]",
+            "xnI9P": true,
+            "xwAfE": true,
+            "yFnxrf": 2486
+        };
+    </script>
+    <title>YouTube</title>
+    <link rel="canonical" href="https://www.youtube.com/watch?v=vOJ_3WuGrzU">
+</head>
+
+<body class="date-20250110 en_US ltr  site-center-aligned site-as-giant-card webkit webkit-537" dir="ltr">
+    <div id="player"></div>
+    <script src="/s/player/3ede36f2/www-embed-player.vflset/www-embed-player.js" nonce="m9I9AzTucf3AgIFnhDP8yQ"></script>
+    <script src="/s/player/3ede36f2/player_ias.vflset/en_US/base.js" name="player/base" nonce="m9I9AzTucf3AgIFnhDP8yQ"></script>
+    <script nonce="m9I9AzTucf3AgIFnhDP8yQ">
+        writeEmbed();
+    </script>
+    <script nonce="m9I9AzTucf3AgIFnhDP8yQ">
+        if (window.ytcsi) {
+            ytcsi.infoGel({
+                serverTimeMs: 74.0
+            }, '');
+        }
+    </script><noscript><div class="player-unavailable"><h1 class="message">An error occurred.</h1><div class="submessage"><a href="https://www.youtube.com/watch?v=vOJ_3WuGrzU" target="_blank">Try watching this video on www.youtube.com</a>, or enable JavaScript if it is disabled in your browser.</div></div></noscript></body>
+
+</html>

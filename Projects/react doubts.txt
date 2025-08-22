@@ -1,0 +1,14 @@
+1.Build simple API using Enviroinment variables and routers
+
+
+
+2.User Management System
+
+In this project, I created a user management system using React, with data fetching powered by fetch API and a backend mockup via jsonplaceholder.typicode.com. I implemented both GET and POST fetch methods to retrieve and add user data, and PUT and DELETE methods to update and remove users from the list. I also incorporated Blueprint.js components like EditableText, InputGroup, and Toaster for dynamic inline editing, form handling, and user notifications.
+
+Throughout this project, I've deepened my understanding of API interactions, state management, and UI development. These skills will significantly contribute to my growth as a developer and help me build more efficient, user-focused applications.
+
+
+3.What is CORS error
+#what is access-control-allow-origin?
+#Response header?

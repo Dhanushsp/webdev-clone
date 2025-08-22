@@ -1,0 +1,56 @@
+<link rel="stylesheet" href="style.css">
+
+<!--Project not completed-->
+<body>
+    <h1>STUDENT FORM</h1>
+    <table id="table1">
+        <tr>
+            <th>Name:</th>
+            <td><input id="name" ></td>
+        </tr>
+
+        <tr>
+            <th>Age:</th>
+            <td><input></td>
+        </tr>
+
+        <tr>
+            <th>Gender:</th>
+            <td>Male<input type="radio" name="gender">Female<input type="radio" name="gender"></td>
+        </tr>
+
+        <tr>
+            <th>Course: </th>
+            <td><select name="select">
+                <option value="Bsc">Bsc</option>
+                <option value="B.Tech">B.Tech</option>
+            </select></td>
+        </tr>
+
+        <tr>
+            <th>Email:</th>
+            <td><input></td>
+        </tr>
+    </table>
+    <button onclick="add()">Save</button>
+
+    <br><br>
+
+    <table>
+        <tr id="table2">
+            <th>NAME</th><th>AGE</th><th>COURSE</th><th>GENDER</th><th>EMAIL</th><th>ACTION</th>
+        </tr>
+
+
+    </table>
+
+</body>
+
+<script>
+    function add(){
+        var name=document.createElement("tr")
+        name.textContent=name.value
+        result.append(name)
+        
+    }
+</script>
